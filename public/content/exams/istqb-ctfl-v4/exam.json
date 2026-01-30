@@ -1,0 +1,34 @@
+{
+  "id": "istqb-ctfl-v4",
+  "name": {
+    "en": "ISTQB Certified Tester Foundation Level v4",
+    "zh": "ISTQB认证测试员基础级 v4"
+  },
+  "description": {
+    "en": "The ISTQB Foundation Level certification is the entry-level certification for software testers. This exam covers fundamental testing concepts, test design techniques, and test management.",
+    "zh": "ISTQB基础级认证是软件测试员的入门级认证。本考试涵盖基础测试概念、测试设计技术和测试管理。"
+  },
+  "version": "4.0",
+  "totalQuestions": 100,
+  "examDuration": 60,
+  "examQuestionCount": 40,
+  "passingScore": 65,
+  "rules": {
+    "en": [
+      "The exam consists of 40 multiple-choice questions",
+      "You have 60 minutes to complete the exam",
+      "Each question has only one correct answer",
+      "You must score at least 65% to pass",
+      "You cannot pause the exam once started",
+      "Answers will be shown only after completing the exam"
+    ],
+    "zh": [
+      "考试包含40道选择题",
+      "您有60分钟完成考试",
+      "每道题只有一个正确答案",
+      "必须达到65%才能通过",
+      "开始后无法暂停考试",
+      "答案仅在完成考试后显示"
+    ]
+  }
+}

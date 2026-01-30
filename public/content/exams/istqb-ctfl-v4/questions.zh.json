@@ -1,0 +1,278 @@
+[
+  {
+    "id": "q1",
+    "type": "single-choice",
+    "question": {
+      "en": "What is the main objective of testing?",
+      "zh": "测试的主要目标是什么？"
+    },
+    "options": [
+      {
+        "id": "a1",
+        "text": {
+          "en": "To find defects",
+          "zh": "发现缺陷"
+        }
+      },
+      {
+        "id": "a2",
+        "text": {
+          "en": "To prove that software works correctly",
+          "zh": "证明软件正确工作"
+        }
+      },
+      {
+        "id": "a3",
+        "text": {
+          "en": "To reduce the risk of software failure",
+          "zh": "降低软件失败的风险"
+        }
+      },
+      {
+        "id": "a4",
+        "text": {
+          "en": "To ensure 100% code coverage",
+          "zh": "确保100%代码覆盖率"
+        }
+      }
+    ],
+    "correctAnswers": ["a3"],
+    "explanation": {
+      "en": "The main objective of testing is to reduce the risk of software failure by finding defects and providing information about the quality of the software.",
+      "zh": "测试的主要目标是通过发现缺陷和提供软件质量信息来降低软件失败的风险。"
+    },
+    "syllabusNodeIds": ["ch1"],
+    "difficulty": "easy",
+    "tags": ["fundamentals", "objectives"]
+  },
+  {
+    "id": "q2",
+    "type": "single-choice",
+    "question": {
+      "en": "Which of the following is a principle of testing?",
+      "zh": "以下哪项是测试原则？"
+    },
+    "options": [
+      {
+        "id": "b1",
+        "text": {
+          "en": "Testing can show the presence of defects, but cannot prove their absence",
+          "zh": "测试可以显示缺陷的存在，但无法证明其不存在"
+        }
+      },
+      {
+        "id": "b2",
+        "text": {
+          "en": "Testing can prove that software is defect-free",
+          "zh": "测试可以证明软件无缺陷"
+        }
+      },
+      {
+        "id": "b3",
+        "text": {
+          "en": "Testing is only necessary for critical systems",
+          "zh": "测试仅对关键系统必要"
+        }
+      },
+      {
+        "id": "b4",
+        "text": {
+          "en": "All tests should be automated",
+          "zh": "所有测试都应自动化"
+        }
+      }
+    ],
+    "correctAnswers": ["b1"],
+    "explanation": {
+      "en": "One of the fundamental principles of testing is that testing can show the presence of defects, but cannot prove their absence. Exhaustive testing is impossible.",
+      "zh": "测试的基本原则之一是测试可以显示缺陷的存在，但无法证明其不存在。穷尽测试是不可能的。"
+    },
+    "syllabusNodeIds": ["ch1"],
+    "difficulty": "medium",
+    "tags": ["principles", "fundamentals"]
+  },
+  {
+    "id": "q3",
+    "type": "single-choice",
+    "question": {
+      "en": "What is the difference between verification and validation?",
+      "zh": "验证和确认的区别是什么？"
+    },
+    "options": [
+      {
+        "id": "c1",
+        "text": {
+          "en": "Verification checks if we are building the product right; validation checks if we are building the right product",
+          "zh": "验证检查我们是否正确地构建产品；确认检查我们是否构建了正确的产品"
+        }
+      },
+      {
+        "id": "c2",
+        "text": {
+          "en": "Verification and validation are the same thing",
+          "zh": "验证和确认是同一件事"
+        }
+      },
+      {
+        "id": "c3",
+        "text": {
+          "en": "Verification is done by developers, validation by testers",
+          "zh": "验证由开发人员完成，确认由测试人员完成"
+        }
+      },
+      {
+        "id": "c4",
+        "text": {
+          "en": "Verification is static testing, validation is dynamic testing",
+          "zh": "验证是静态测试，确认是动态测试"
+        }
+      }
+    ],
+    "correctAnswers": ["c1"],
+    "explanation": {
+      "en": "Verification checks if we are building the product right (process-focused), while validation checks if we are building the right product (product-focused).",
+      "zh": "验证检查我们是否正确地构建产品（关注过程），而确认检查我们是否构建了正确的产品（关注产品）。"
+    },
+    "syllabusNodeIds": ["ch1"],
+    "difficulty": "medium",
+    "tags": ["verification", "validation", "fundamentals"]
+  },
+  {
+    "id": "q4",
+    "type": "single-choice",
+    "question": {
+      "en": "In which test level are integration tests typically performed?",
+      "zh": "集成测试通常在哪个测试级别执行？"
+    },
+    "options": [
+      {
+        "id": "d1",
+        "text": {
+          "en": "Component testing",
+          "zh": "组件测试"
+        }
+      },
+      {
+        "id": "d2",
+        "text": {
+          "en": "Integration testing",
+          "zh": "集成测试"
+        }
+      },
+      {
+        "id": "d3",
+        "text": {
+          "en": "System testing",
+          "zh": "系统测试"
+        }
+      },
+      {
+        "id": "d4",
+        "text": {
+          "en": "Acceptance testing",
+          "zh": "验收测试"
+        }
+      }
+    ],
+    "correctAnswers": ["d2"],
+    "explanation": {
+      "en": "Integration testing is a test level where individual software modules are combined and tested as a group.",
+      "zh": "集成测试是一个测试级别，其中将单个软件模块组合在一起并作为组进行测试。"
+    },
+    "syllabusNodeIds": ["ch2"],
+    "difficulty": "easy",
+    "tags": ["test-levels", "integration"]
+  },
+  {
+    "id": "q5",
+    "type": "single-choice",
+    "question": {
+      "en": "What is the purpose of acceptance testing?",
+      "zh": "验收测试的目的是什么？"
+    },
+    "options": [
+      {
+        "id": "e1",
+        "text": {
+          "en": "To verify that individual components work correctly",
+          "zh": "验证单个组件是否正确工作"
+        }
+      },
+      {
+        "id": "e2",
+        "text": {
+          "en": "To verify that the system meets user requirements and is ready for use",
+          "zh": "验证系统是否满足用户需求并可以使用"
+        }
+      },
+      {
+        "id": "e3",
+        "text": {
+          "en": "To find as many defects as possible",
+          "zh": "尽可能多地发现缺陷"
+        }
+      },
+      {
+        "id": "e4",
+        "text": {
+          "en": "To test the integration between components",
+          "zh": "测试组件之间的集成"
+        }
+      }
+    ],
+    "correctAnswers": ["e2"],
+    "explanation": {
+      "en": "Acceptance testing is performed to verify that the system meets user requirements and is ready for use in the operational environment.",
+      "zh": "执行验收测试是为了验证系统满足用户需求并可以在操作环境中使用。"
+    },
+    "syllabusNodeIds": ["ch2"],
+    "difficulty": "easy",
+    "tags": ["test-levels", "acceptance"]
+  },
+  {
+    "id": "q6",
+    "type": "single-choice",
+    "question": {
+      "en": "What is static testing?",
+      "zh": "什么是静态测试？"
+    },
+    "options": [
+      {
+        "id": "f1",
+        "text": {
+          "en": "Testing that requires the code to be executed",
+          "zh": "需要执行代码的测试"
+        }
+      },
+      {
+        "id": "f2",
+        "text": {
+          "en": "Testing performed without executing the software",
+          "zh": "在不执行软件的情况下进行的测试"
+        }
+      },
+      {
+        "id": "f3",
+        "text": {
+          "en": "Testing performed only at the end of development",
+          "zh": "仅在开发结束时进行的测试"
+        }
+      },
+      {
+        "id": "f4",
+        "text": {
+          "en": "Testing that checks only the user interface",
+          "zh": "仅检查用户界面的测试"
+        }
+      }
+    ],
+    "correctAnswers": ["f2"],
+    "explanation": {
+      "en": "Static testing is performed without executing the software. It includes reviews, static analysis, and inspections.",
+      "zh": "静态测试是在不执行软件的情况下进行的。它包括评审、静态分析和检查。"
+    },
+    "syllabusNodeIds": ["ch3"],
+    "difficulty": "easy",
+    "tags": ["static-testing", "fundamentals"]
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "id": "root",
+  "title": {
+    "en": "ISTQB CTFL v4 Syllabus",
+    "zh": "ISTQB CTFL v4 教学大纲"
+  },
+  "children": [
+    {
+      "id": "ch1",
+      "title": {
+        "en": "Chapter 1: Fundamentals of Testing",
+        "zh": "第1章：测试基础"
+      },
+      "questionIds": ["q1", "q2", "q3"]
+    },
+    {
+      "id": "ch2",
+      "title": {
+        "en": "Chapter 2: Testing Throughout the Software Development Lifecycle",
+        "zh": "第2章：软件开发生命周期中的测试"
+      },
+      "questionIds": ["q4", "q5"]
+    },
+    {
+      "id": "ch3",
+      "title": {
+        "en": "Chapter 3: Static Testing",
+        "zh": "第3章：静态测试"
+      },
+      "questionIds": ["q6"]
+    }
+  ]
+}
