@@ -1,0 +1,252 @@
+[
+  {
+    "questionId": "istqb-ctfl-v4-q001",
+    "examId": "istqb-ctfl-v4",
+    "type": "single",
+    "syllabusNodeId": "ch1",
+    "tags": ["fundamentals"],
+    "stem": {
+      "en": "What is the main objective of testing?",
+      "zh": "测试的主要目标是什么？"
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": {
+          "en": "To find defects",
+          "zh": "发现缺陷"
+        }
+      },
+      {
+        "key": "B",
+        "text": {
+          "en": "To prove that software works correctly",
+          "zh": "证明软件正确工作"
+        }
+      },
+      {
+        "key": "C",
+        "text": {
+          "en": "To reduce the risk of software failure",
+          "zh": "降低软件失败的风险"
+        }
+      },
+      {
+        "key": "D",
+        "text": {
+          "en": "To ensure 100% code coverage",
+          "zh": "确保100%代码覆盖率"
+        }
+      }
+    ],
+    "answer": {
+      "correctKeys": ["C"]
+    },
+    "explanation": {
+      "en": "The main objective of testing is to reduce the risk of software failure by finding defects and providing information about the quality of the software. While finding defects is important, it is a means to an end, not the end itself.",
+      "zh": "测试的主要目标是通过发现缺陷和提供软件质量信息来降低软件失败的风险。虽然发现缺陷很重要，但它只是达到目的的手段，而不是目的本身。"
+    },
+    "keywords": ["testing objectives", "risk reduction", "quality"],
+    "difficulty": 2
+  },
+  {
+    "questionId": "istqb-ctfl-v4-q002",
+    "examId": "istqb-ctfl-v4",
+    "type": "single",
+    "syllabusNodeId": "ch1",
+    "tags": ["fundamentals", "testing-principles"],
+    "stem": {
+      "en": "Which of the following is a fundamental principle of testing?",
+      "zh": "以下哪项是测试的基本原则？"
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": {
+          "en": "Testing can show the presence of defects, but cannot prove their absence",
+          "zh": "测试可以显示缺陷的存在，但无法证明缺陷的不存在"
+        }
+      },
+      {
+        "key": "B",
+        "text": {
+          "en": "Testing can prove that software is defect-free",
+          "zh": "测试可以证明软件没有缺陷"
+        }
+      },
+      {
+        "key": "C",
+        "text": {
+          "en": "Testing should be performed only by independent testers",
+          "zh": "测试应该只由独立的测试人员执行"
+        }
+      },
+      {
+        "key": "D",
+        "text": {
+          "en": "Testing should start only after coding is complete",
+          "zh": "测试应该只在编码完成后开始"
+        }
+      }
+    ],
+    "answer": {
+      "correctKeys": ["A"]
+    },
+    "explanation": {
+      "en": "One of the fundamental principles of testing is that testing can show the presence of defects, but cannot prove their absence. This principle acknowledges that exhaustive testing is impossible.",
+      "zh": "测试的基本原则之一是测试可以显示缺陷的存在，但无法证明缺陷的不存在。这一原则承认了穷尽测试是不可能的。"
+    },
+    "keywords": ["testing principles", "defect detection", "exhaustive testing"],
+    "difficulty": 3
+  },
+  {
+    "questionId": "istqb-ctfl-v4-q003",
+    "examId": "istqb-ctfl-v4",
+    "type": "single",
+    "syllabusNodeId": "ch2",
+    "tags": ["sdlc", "lifecycle"],
+    "stem": {
+      "en": "In which SDLC model is testing typically performed after coding is complete?",
+      "zh": "在哪个SDLC模型中，测试通常在编码完成后执行？"
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": {
+          "en": "Agile model",
+          "zh": "敏捷模型"
+        }
+      },
+      {
+        "key": "B",
+        "text": {
+          "en": "V-model",
+          "zh": "V模型"
+        }
+      },
+      {
+        "key": "C",
+        "text": {
+          "en": "Waterfall model",
+          "zh": "瀑布模型"
+        }
+      },
+      {
+        "key": "D",
+        "text": {
+          "en": "Iterative model",
+          "zh": "迭代模型"
+        }
+      }
+    ],
+    "answer": {
+      "correctKeys": ["C"]
+    },
+    "explanation": {
+      "en": "In the Waterfall model, testing is typically performed as a separate phase after coding is complete. This sequential approach contrasts with Agile and V-model where testing activities are integrated earlier.",
+      "zh": "在瀑布模型中，测试通常在编码完成后作为独立阶段执行。这种顺序方法不同于敏捷和V模型，后者更早地集成测试活动。"
+    },
+    "keywords": ["waterfall", "sdlc", "testing phases"],
+    "difficulty": 2
+  },
+  {
+    "questionId": "istqb-ctfl-v4-q004",
+    "examId": "istqb-ctfl-v4",
+    "type": "single",
+    "syllabusNodeId": "ch2",
+    "tags": ["sdlc", "agile"],
+    "stem": {
+      "en": "What is a key characteristic of testing in Agile development?",
+      "zh": "敏捷开发中测试的关键特征是什么？"
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": {
+          "en": "Testing is performed only at the end of the project",
+          "zh": "测试只在项目结束时执行"
+        }
+      },
+      {
+        "key": "B",
+        "text": {
+          "en": "Testing is integrated throughout the development process",
+          "zh": "测试贯穿整个开发过程"
+        }
+      },
+      {
+        "key": "C",
+        "text": {
+          "en": "Only automated testing is used",
+          "zh": "只使用自动化测试"
+        }
+      },
+      {
+        "key": "D",
+        "text": {
+          "en": "Testing is performed by a separate testing team",
+          "zh": "测试由独立的测试团队执行"
+        }
+      }
+    ],
+    "answer": {
+      "correctKeys": ["B"]
+    },
+    "explanation": {
+      "en": "In Agile development, testing is integrated throughout the development process. Testers work closely with developers, and testing activities occur continuously rather than being deferred to the end.",
+      "zh": "在敏捷开发中，测试贯穿整个开发过程。测试人员与开发人员密切合作，测试活动持续进行，而不是推迟到最后。"
+    },
+    "keywords": ["agile", "continuous testing", "integration"],
+    "difficulty": 3
+  },
+  {
+    "questionId": "istqb-ctfl-v4-q005",
+    "examId": "istqb-ctfl-v4",
+    "type": "single",
+    "syllabusNodeId": "ch3",
+    "tags": ["static-testing", "reviews"],
+    "stem": {
+      "en": "What is the main purpose of static testing?",
+      "zh": "静态测试的主要目的是什么？"
+    },
+    "options": [
+      {
+        "key": "A",
+        "text": {
+          "en": "To execute the code and find runtime errors",
+          "zh": "执行代码并发现运行时错误"
+        }
+      },
+      {
+        "key": "B",
+        "text": {
+          "en": "To examine work products without executing them",
+          "zh": "在不执行的情况下检查工作产品"
+        }
+      },
+      {
+        "key": "C",
+        "text": {
+          "en": "To test the user interface",
+          "zh": "测试用户界面"
+        }
+      },
+      {
+        "key": "D",
+        "text": {
+          "en": "To measure code coverage",
+          "zh": "测量代码覆盖率"
+        }
+      }
+    ],
+    "answer": {
+      "correctKeys": ["B"]
+    },
+    "explanation": {
+      "en": "Static testing involves examining work products (such as requirements, design documents, or code) without executing them. This helps find defects early in the development lifecycle.",
+      "zh": "静态测试涉及在不执行的情况下检查工作产品（如需求、设计文档或代码）。这有助于在开发生命周期早期发现缺陷。"
+    },
+    "keywords": ["static testing", "reviews", "early detection"],
+    "difficulty": 2
+  }
+]

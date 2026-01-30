@@ -1,0 +1,62 @@
+{
+  "id": "root",
+  "title": {
+    "en": "ISTQB CTFL v4 Syllabus",
+    "zh": "ISTQB CTFL v4 教学大纲"
+  },
+  "description": {
+    "en": "Complete syllabus for ISTQB Foundation Level v4 certification",
+    "zh": "ISTQB基础级v4认证完整教学大纲"
+  },
+  "children": [
+    {
+      "id": "ch1",
+      "title": {
+        "en": "Chapter 1: Fundamentals of Testing",
+        "zh": "第1章：测试基础"
+      },
+      "description": {
+        "en": "Basic concepts and principles of software testing",
+        "zh": "软件测试的基本概念和原则"
+      },
+      "tags": ["fundamentals", "testing-basics"],
+      "topics": ["testing-objectives", "testing-principles", "test-process"],
+      "children": [
+        {
+          "id": "ch1.1",
+          "title": {
+            "en": "1.1 What is Testing?",
+            "zh": "1.1 什么是测试？"
+          },
+          "tags": ["testing-definition"]
+        }
+      ]
+    },
+    {
+      "id": "ch2",
+      "title": {
+        "en": "Chapter 2: Testing Throughout the Software Development Lifecycle",
+        "zh": "第2章：软件开发生命周期中的测试"
+      },
+      "description": {
+        "en": "Testing activities in different SDLC models",
+        "zh": "不同SDLC模型中的测试活动"
+      },
+      "tags": ["sdlc", "lifecycle"],
+      "topics": ["waterfall", "agile", "v-model"]
+    },
+    {
+      "id": "ch3",
+      "title": {
+        "en": "Chapter 3: Static Testing",
+        "zh": "第3章：静态测试"
+      },
+      "description": {
+        "en": "Static analysis and review techniques",
+        "zh": "静态分析和评审技术"
+      },
+      "tags": ["static-testing", "reviews"],
+      "topics": ["code-review", "walkthrough", "inspection"]
+    }
+  ]
+}
