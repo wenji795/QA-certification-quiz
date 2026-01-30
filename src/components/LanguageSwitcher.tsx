@@ -1,17 +1,16 @@
 'use client'
 
-import { useExamStore } from '@/core/store/useExamStore'
-import { LanguageMode } from '@/core/types/session'
+import { useAppStore } from '@/core/store/useAppStore'
 
 export default function LanguageSwitcher() {
-  const { languageMode, setLanguageMode } = useExamStore()
+  const { languageMode, setLanguageMode } = useAppStore()
 
   return (
     <div className="flex items-center space-x-2 bg-gray-100 rounded-lg p-1">
       <button
-        onClick={() => setLanguageMode(LanguageMode.EN_ONLY)}
+        onClick={() => setLanguageMode('en')}
         className={`px-3 py-1 rounded text-sm ${
-          languageMode === LanguageMode.EN_ONLY
+          languageMode === 'en'
             ? 'bg-blue-500 text-white'
             : 'text-gray-700 hover:bg-gray-200'
         }`}
@@ -19,9 +18,9 @@ export default function LanguageSwitcher() {
         EN
       </button>
       <button
-        onClick={() => setLanguageMode(LanguageMode.ZH_ONLY)}
+        onClick={() => setLanguageMode('zh')}
         className={`px-3 py-1 rounded text-sm ${
-          languageMode === LanguageMode.ZH_ONLY
+          languageMode === 'zh'
             ? 'bg-blue-500 text-white'
             : 'text-gray-700 hover:bg-gray-200'
         }`}
@@ -29,9 +28,9 @@ export default function LanguageSwitcher() {
         中文
       </button>
       <button
-        onClick={() => setLanguageMode(LanguageMode.BOTH)}
+        onClick={() => setLanguageMode('both')}
         className={`px-3 py-1 rounded text-sm ${
-          languageMode === LanguageMode.BOTH
+          languageMode === 'both'
             ? 'bg-blue-500 text-white'
             : 'text-gray-700 hover:bg-gray-200'
         }`}
