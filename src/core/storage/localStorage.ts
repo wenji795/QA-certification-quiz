@@ -1,10 +1,12 @@
 import { UserProgress } from '../types/session';
 import { Session } from '../types/session';
 import { LanguageMode } from '../types/session';
+import { safeGetJSON, safeSetJSON, safeGetItem, safeSetItem, safeRemoveItem } from './safeStorage';
 
 const STORAGE_KEYS = {
-  PROGRESS: (examId: string) => `exam_progress_${examId}`,
-  LAST_SESSION: (examId: string) => `exam_last_session_${examId}`,
+  PROGRESS: (examId: string) => `progress:${examId}`,
+  WRONG: (examId: string) => `wrong:${examId}`,
+  LAST_SESSION: (examId: string) => `lastSession:${examId}`,
   LANGUAGE_MODE: 'app_language_mode',
 } as const;
 
@@ -12,27 +14,14 @@ const STORAGE_KEYS = {
  * Save user progress for an exam
  */
 export function saveProgress(examId: string, progress: UserProgress): void {
-  try {
-    const key = STORAGE_KEYS.PROGRESS(examId);
-    localStorage.setItem(key, JSON.stringify(progress));
-  } catch (error) {
-    console.error(`Failed to save progress for ${examId}:`, error);
-  }
+  safeSetJSON(STORAGE_KEYS.PROGRESS(examId), progress);
 }
 
 /**
  * Load user progress for an exam
  */
 export function loadProgress(examId: string): UserProgress | null {
-  try {
-    const key = STORAGE_KEYS.PROGRESS(examId);
-    const data = localStorage.getItem(key);
-    if (!data) return null;
-    return JSON.parse(data) as UserProgress;
-  } catch (error) {
-    console.error(`Failed to load progress for ${examId}:`, error);
-    return null;
-  }
+  return safeGetJSON<UserProgress>(STORAGE_KEYS.PROGRESS(examId));
 }
 
 /**
@@ -62,51 +51,30 @@ export function initializeProgress(examId: string): UserProgress {
  * Save last session
  */
 export function saveLastSession(examId: string, session: Session): void {
-  try {
-    const key = STORAGE_KEYS.LAST_SESSION(examId);
-    localStorage.setItem(key, JSON.stringify(session));
-  } catch (error) {
-    console.error(`Failed to save last session for ${examId}:`, error);
-  }
+  safeSetJSON(STORAGE_KEYS.LAST_SESSION(examId), session);
 }
 
 /**
  * Load last session
  */
 export function loadLastSession(examId: string): Session | null {
-  try {
-    const key = STORAGE_KEYS.LAST_SESSION(examId);
-    const data = localStorage.getItem(key);
-    if (!data) return null;
-    return JSON.parse(data) as Session;
-  } catch (error) {
-    console.error(`Failed to load last session for ${examId}:`, error);
-    return null;
-  }
+  return safeGetJSON<Session>(STORAGE_KEYS.LAST_SESSION(examId));
 }
 
 /**
  * Save language mode preference
  */
 export function saveLanguageMode(mode: LanguageMode): void {
-  try {
-    localStorage.setItem(STORAGE_KEYS.LANGUAGE_MODE, mode);
-  } catch (error) {
-    console.error('Failed to save language mode:', error);
-  }
+  safeSetItem(STORAGE_KEYS.LANGUAGE_MODE, mode);
 }
 
 /**
  * Load language mode preference
  */
 export function loadLanguageMode(): LanguageMode {
-  try {
-    const mode = localStorage.getItem(STORAGE_KEYS.LANGUAGE_MODE);
-    if (mode && Object.values(LanguageMode).includes(mode as LanguageMode)) {
-      return mode as LanguageMode;
-    }
-  } catch (error) {
-    console.error('Failed to load language mode:', error);
+  const mode = safeGetItem(STORAGE_KEYS.LANGUAGE_MODE);
+  if (mode && Object.values(LanguageMode).includes(mode as LanguageMode)) {
+    return mode as LanguageMode;
   }
   return LanguageMode.BOTH; // Default
 }
@@ -128,8 +96,9 @@ export function updateProgressWithAnswer(
     progress.stats.totalCorrect++;
   } else {
     progress.stats.totalIncorrect++;
-    // Add to wrong questions if not already there
-    if (!progress.wrongQuestionIds.includes(questionId)) {
+    // Add to wrong questions if not already there and not mastered
+    if (!progress.wrongQuestionIds.includes(questionId) && 
+        !progress.masteredQuestionIds.includes(questionId)) {
       progress.wrongQuestionIds.push(questionId);
     }
   }
@@ -155,6 +124,14 @@ export function updateProgressWithAnswer(
   }
   
   saveProgress(examId, progress);
+  
+  // Also update wrong questions set
+  if (!isCorrect) {
+    const wrong = safeGetJSON<string[]>(STORAGE_KEYS.WRONG(examId)) || [];
+    if (!wrong.includes(questionId)) {
+      safeSetJSON(STORAGE_KEYS.WRONG(examId), [...wrong, questionId]);
+    }
+  }
 }
 
 /**
@@ -162,14 +139,25 @@ export function updateProgressWithAnswer(
  */
 export function markQuestionAsMastered(examId: string, questionId: string): void {
   const progress = loadProgress(examId);
-  if (!progress) return;
-  
-  if (!progress.masteredQuestionIds.includes(questionId)) {
-    progress.masteredQuestionIds.push(questionId);
-    // Remove from wrong questions if present
-    progress.wrongQuestionIds = progress.wrongQuestionIds.filter(id => id !== questionId);
-    saveProgress(examId, progress);
+  if (!progress) {
+    // Initialize progress if it doesn't exist
+    initializeProgress(examId);
+    const newProgress = loadProgress(examId)!;
+    newProgress.masteredQuestionIds.push(questionId);
+    saveProgress(examId, newProgress);
+  } else {
+    if (!progress.masteredQuestionIds.includes(questionId)) {
+      progress.masteredQuestionIds.push(questionId);
+      // Remove from wrong questions if present
+      progress.wrongQuestionIds = progress.wrongQuestionIds.filter(id => id !== questionId);
+      saveProgress(examId, progress);
+    }
   }
+  
+  // Also update wrong questions set
+  const wrong = safeGetJSON<string[]>(STORAGE_KEYS.WRONG(examId)) || [];
+  const updatedWrong = wrong.filter(id => id !== questionId);
+  safeSetJSON(STORAGE_KEYS.WRONG(examId), updatedWrong);
 }
 
 /**
@@ -181,4 +169,27 @@ export function unmarkQuestionAsMastered(examId: string, questionId: string): vo
   
   progress.masteredQuestionIds = progress.masteredQuestionIds.filter(id => id !== questionId);
   saveProgress(examId, progress);
+}
+
+/**
+ * Get wrong questions for an exam
+ */
+export function getWrongQuestions(examId: string): string[] {
+  return safeGetJSON<string[]>(STORAGE_KEYS.WRONG(examId)) || [];
+}
+
+/**
+ * Remove wrong question
+ */
+export function removeWrongQuestion(examId: string, questionId: string): void {
+  const wrong = getWrongQuestions(examId);
+  const updated = wrong.filter(id => id !== questionId);
+  safeSetJSON(STORAGE_KEYS.WRONG(examId), updated);
+  
+  // Also update progress
+  const progress = loadProgress(examId);
+  if (progress) {
+    progress.wrongQuestionIds = progress.wrongQuestionIds.filter(id => id !== questionId);
+    saveProgress(examId, progress);
+  }
 }
