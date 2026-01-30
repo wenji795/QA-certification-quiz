@@ -13,6 +13,7 @@ import {
 } from '../engine/sessionEngine';
 import { SessionMode } from '../types/session';
 import type { Question, UserAnswer } from '../types/question';
+import type { UserProgress } from '../types/session';
 import { safeGetJSON, safeSetJSON, safeRemoveItem } from '../storage/safeStorage';
 
 /**
@@ -37,7 +38,8 @@ interface WrongQuestions {
  */
 function loadWrongQuestions(examId: string): WrongQuestions {
   const stored = safeGetJSON<string[]>(getStorageKeys(examId).wrong);
-  const mastered = safeGetJSON<string[]>(getStorageKeys(examId).progress)?.masteredQuestionIds || [];
+  const progress = safeGetJSON<UserProgress>(getStorageKeys(examId).progress);
+  const mastered = progress?.masteredQuestionIds || [];
   
   return {
     questionIds: new Set(stored || []),

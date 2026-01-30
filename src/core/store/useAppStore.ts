@@ -1,7 +1,7 @@
 import { create } from 'zustand';
 import { persist } from 'zustand/middleware';
 import { LanguageMode } from '../types/session';
-import { safeGetJSON, safeSetJSON } from '../storage/safeStorage';
+import { safeGetJSON, safeSetJSON, safeGetItem, safeSetItem, safeRemoveItem } from '../storage/safeStorage';
 
 /**
  * Language filter type (simplified for app store)
@@ -107,13 +107,14 @@ export const useAppStore = create<AppStore>()(
       name: STORAGE_KEY,
       // Custom storage that handles SSR
       storage: {
-        getItem: (name) => {
-          return safeGetItem(name) ?? null;
+        getItem: (name: string) => {
+          const item = safeGetItem(name);
+          return item ? JSON.parse(item) : null;
         },
-        setItem: (name, value) => {
-          safeSetItem(name, value);
+        setItem: (name: string, value: any) => {
+          safeSetItem(name, JSON.stringify(value));
         },
-        removeItem: (name) => {
+        removeItem: (name: string) => {
           safeRemoveItem(name);
         },
       },

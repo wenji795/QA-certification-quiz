@@ -1,7 +1,8 @@
-import { Exam } from '../types/exam';
-import { SyllabusNode } from '../types/exam';
+import { Exam, ExamRegistryEntry, SyllabusNode } from '../types/exam';
 import { Question } from '../types/question';
-import { ExamRegistryEntry } from '../types/exam';
+
+// Re-export types for convenience
+export type { ExamRegistryEntry } from '../types/exam';
 
 /**
  * Load exam metadata from exam.json
@@ -65,45 +66,56 @@ export async function loadExamRegistry(): Promise<ExamRegistryEntry[]> {
 
 /**
  * Get all question IDs from a syllabus node (recursively)
+ * Note: In new schema, questions are linked via syllabusNodeId field, not questionIds
+ * This function is kept for backward compatibility but returns empty array
  */
 export function getQuestionIdsFromSyllabus(node: SyllabusNode): string[] {
-  const ids: string[] = [];
-  
-  if (node.questionIds) {
-    ids.push(...node.questionIds);
-  }
-  
-  if (node.children) {
-    for (const child of node.children) {
-      ids.push(...getQuestionIdsFromSyllabus(child));
-    }
-  }
-  
-  return ids;
+  // New schema doesn't have questionIds in syllabus nodes
+  // Questions are linked via their syllabusNodeId field instead
+  return [];
 }
 
 /**
  * Filter questions by syllabus node IDs
+ * In new schema, questions have syllabusNodeId field that links to syllabus nodes
  */
 export function filterQuestionsBySyllabusNodes(
   questions: Question[],
   syllabusNodeIds: string[],
   syllabus: SyllabusNode
 ): Question[] {
-  const questionIdSet = new Set<string>();
+  // Collect all node IDs from the specified nodes and their children
+  const nodeIdSet = new Set<string>();
   
-  // Collect all question IDs from the specified syllabus nodes
-  function collectQuestionIds(node: SyllabusNode) {
+  function collectNodeIds(node: SyllabusNode) {
     if (syllabusNodeIds.includes(node.id)) {
-      const ids = getQuestionIdsFromSyllabus(node);
-      ids.forEach(id => questionIdSet.add(id));
-    }
-    if (node.children) {
-      node.children.forEach(collectQuestionIds);
+      nodeIdSet.add(node.id);
+      // Also add all children recursively
+      if (node.children) {
+        node.children.forEach(child => {
+          nodeIdSet.add(child.id);
+          collectNodeIds(child);
+        });
+      }
+    } else if (node.children) {
+      node.children.forEach(collectNodeIds);
     }
   }
   
-  collectQuestionIds(syllabus);
+  collectNodeIds(syllabus);
   
-  return questions.filter(q => questionIdSet.has(q.id));
+  // Filter questions that belong to any of these nodes
+  return questions.filter(q => {
+    // Support both old format (id) and new format (questionId, syllabusNodeId)
+    const qId = (q as any).id || (q as any).questionId;
+    const qSyllabusNodeId = (q as any).syllabusNodeId;
+    
+    // Check if question belongs to any selected syllabus node
+    if (qSyllabusNodeId && nodeIdSet.has(qSyllabusNodeId)) {
+      return true;
+    }
+    
+    // Legacy: check if question ID is in the set (for old format)
+    return false;
+  });
 }

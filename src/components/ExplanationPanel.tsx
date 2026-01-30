@@ -16,12 +16,10 @@ function renderBilingual(
   text: { en: string; zh: string },
   languageMode: LanguageMode
 ): React.ReactNode {
-  const mode = typeof languageMode === 'string' ? languageMode : languageMode;
-  
-  if (mode === LanguageMode.EN_ONLY || mode === 'en-only') {
+  if (languageMode === LanguageMode.EN_ONLY) {
     return <div>{text.en}</div>;
   }
-  if (mode === LanguageMode.ZH_ONLY || mode === 'zh-only') {
+  if (languageMode === LanguageMode.ZH_ONLY) {
     return <div>{text.zh}</div>;
   }
   // Both or default
@@ -62,10 +60,10 @@ export function ExplanationPanel({
           </h3>
           <p className={`text-sm ${isCorrect ? 'text-green-700' : 'text-red-700'}`}>
             {isCorrect
-              ? (languageMode === LanguageMode.ZH_ONLY || languageMode === 'zh-only')
+              ? languageMode === LanguageMode.ZH_ONLY
                 ? '回答正确'
                 : 'Your answer is correct'
-              : (languageMode === LanguageMode.ZH_ONLY || languageMode === 'zh-only')
+              : languageMode === LanguageMode.ZH_ONLY
               ? '回答错误'
               : 'Your answer is incorrect'}
           </p>
@@ -74,7 +72,7 @@ export function ExplanationPanel({
 
       <div className="mt-3">
         <h4 className="font-semibold text-gray-800 mb-2">
-          {(languageMode === LanguageMode.ZH_ONLY || languageMode === 'zh-only') ? '解释：' : 'Explanation:'}
+          {languageMode === LanguageMode.ZH_ONLY ? '解释：' : 'Explanation:'}
         </h4>
         <div className="text-gray-700">
           {renderBilingual(question.explanation, languageMode)}
@@ -85,7 +83,7 @@ export function ExplanationPanel({
         <div className="mt-3 pt-3 border-t border-gray-200">
           <div className="flex flex-wrap gap-2">
             <span className="text-xs font-semibold text-gray-600">
-              {(languageMode === LanguageMode.ZH_ONLY || languageMode === 'zh-only') ? '关键词：' : 'Keywords:'}
+              {languageMode === LanguageMode.ZH_ONLY ? '关键词：' : 'Keywords:'}
             </span>
             {question.keywords.map((keyword, index) => (
               <span

@@ -19,12 +19,10 @@ function renderBilingual(
   text: { en: string; zh: string },
   languageMode: LanguageMode
 ): React.ReactNode {
-  const mode = typeof languageMode === 'string' ? languageMode : languageMode;
-  
-  if (mode === LanguageMode.EN_ONLY || mode === 'en-only') {
+  if (languageMode === LanguageMode.EN_ONLY) {
     return <div>{text.en}</div>;
   }
-  if (mode === LanguageMode.ZH_ONLY || mode === 'zh-only') {
+  if (languageMode === LanguageMode.ZH_ONLY) {
     return <div>{text.zh}</div>;
   }
   // Both or default
