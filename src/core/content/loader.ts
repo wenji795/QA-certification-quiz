@@ -1,5 +1,6 @@
 import { Exam, ExamRegistryEntry, SyllabusNode } from '../types/exam';
 import { Question } from '../types/question';
+import { adaptQuestions } from './adapter';
 
 // Re-export types for convenience
 export type { ExamRegistryEntry } from '../types/exam';
@@ -36,6 +37,7 @@ export async function loadSyllabus(examId: string): Promise<SyllabusNode> {
 
 /**
  * Load questions for a specific language
+ * Automatically adapts legacy format to new format
  */
 export async function loadQuestions(examId: string, language: 'en' | 'zh'): Promise<Question[]> {
   try {
@@ -43,7 +45,9 @@ export async function loadQuestions(examId: string, language: 'en' | 'zh'): Prom
     if (!response.ok) {
       throw new Error(`Failed to load questions: ${response.statusText}`);
     }
-    return await response.json();
+    const questions = await response.json();
+    // Adapt legacy format if needed
+    return adaptQuestions(questions, examId);
   } catch (error) {
     throw new Error(`Error loading questions for ${examId} (${language}): ${error}`);
   }

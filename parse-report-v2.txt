@@ -1,0 +1,967 @@
+ISTQB PDF Parse Report V2
+==================================================
+Generated: 2026-01-31T01:37:27.629Z
+
+English PDF Errors: 466
+
+Page 1, Q0001:
+Failed to extract complete question structure
+
+Question #:1
+Which of the following statements about static testing is true?
+Static testing is NOT suitable for finding coding defects. For this, dynamic testing is necessary.
+Static testing should b
+
+
+Page 1, Q0002:
+Failed to extract complete question structure
+
+Question #:2
+Which ONE of the following options BEST describes black-box test techniques?
+Black-box testing techniques are based on experience with the test object without knowing the internal 
+struc
+
+
+Page 1, Q0003:
+Failed to extract complete question structure
+
+Question #:3
+A requirement specifies that if the total amount of sales (TAS) made during the year by a corporate seller is 
+300,000€ or more, the bonus that must be paid to the seller is 100% of a ce
+
+
+Page 2, Q0004:
+Failed to extract complete question structure
+
+Question #:4
+Which of the following answers describes a reason for adopting experience-based testing techniques?
+Experience-based test techniques provide more systematic coverage cnteria than black-b
+
+
+Page 3, Q0005:
+Failed to extract complete question structure
+
+Question #:5
+Which ONE of the following statements would you expect to be the MOST DIRECT advantage of the whole-
+team approach?
+Capitalizing on the combined skills of business representatives, teste
+
+
+Page 4, Q0006:
+Failed to extract complete question structure
+
+Question #:6
+You are a test manager responsible for implementing risk-based testing in your organization which deals with 
+software in the healthcare domain. You are writing a handbook of various pro
+
+
+Page 4, Q0007:
+Failed to extract complete question structure
+
+Question #:7
+Which review type, also known as a “buddy check”, is commonly used in Agile development?
+Inspection.
+Walkthrough.
+Technical review.
+Informal review.
+Answer: D
+Explanation
+In Agile develo
+
+
+Page 4, Q0008:
+Failed to extract complete question structure
+
+Question #:8
+A software company decides to invest in reviews of various types. The thought process they have is that each 
+artifact needs to be reviewed using only one of the review methods depending
+
+
+Page 5, Q0009:
+Failed to extract complete question structure
+
+Question #:9
+You work as a test manager for a supplier of PC games which can be purchased and downloaded via an online 
+store. A tester from your team recorded the following failure caused by a defec
+
+
+Page 6, Q0010:
+Failed to extract complete question structure
+
+Question #:10
+Which of the following statements about static testing and dynamic testing is TRUE?
+Static testing is better suited than dynamic testing for highlighting issues that could indicate 
+ina
+
+
+Page 7, Q0011:
+Failed to extract complete question structure
+
+Question #:11
+Which of the following statements regarding the testing quadrants model is correct?
+The testing quadrants model provides a way of differentiating between types of tests and assists in 
+
+
+
+Page 7, Q0012:
+Failed to extract complete question structure
+
+Question #:12
+Which of the following statements about estimation of the test effort is WRONG?
+Once the test effort is estimated, resources can be identified and a schedule can be drawn up.
+
+ISTQB - I
+
+
+Page 8, Q0013:
+Failed to extract complete question structure
+
+Question #:13
+A test engineer finds a defect while testing. After the developer has fixed the defect, the test engineer decides 
+to re-run a complete section of the tests. Which of the following is c
+
+
+Page 9, Q0014:
+Failed to extract complete question structure
+
+Question #:14
+Which TWO of the following are benefits of continuous integration?
+I. Allows earlier detection and easier root cause analysis of integration problems and conflicting changes.
+II. Remove
+
+
+Page 10, Q0015:
+Failed to extract complete question structure
+
+Question #:15
+A new web app aims at offering a rich user experience. As a functional tester, you have run some functional 
+tests to verify that, before releasing the app, such app works correctly on 
+
+
+Page 11, Q0016:
+Failed to extract complete question structure
+
+Question #:16
+Which of the following is a function of a dynamic analysis tool?
+Provide support for traceability of tests, test results and incidents to source documents
+Monitor the allocation, use an
+
+
+Page 12, Q0017:
+Failed to extract complete question structure
+
+Question #:17
+Which of the following statements does NOT describe good testing practice, regardless of the SDLC chosen?
+All development activities are subject to quality control.
+
+ISTQB - ISTQB-CTFL
+
+
+
+Page 12, Q0018:
+Failed to extract complete question structure
+
+Question #:18
+Which of the following statements is TRUE?
+User acceptance tests are usually automated and aim to verify the acceptance criteria for user stories
+Acceptance criteria for user stories ca
+
+
+Page 13, Q0019:
+Failed to extract complete question structure
+
+Question #:19
+Which of the following BEST matches the attributes with a level of testing?
+I. Stubs and drivers are often used
+II The lest environment should correspond to the production environment
+I
+
+
+Page 14, Q0020:
+Failed to extract complete question structure
+
+Question #:20
+A class grade application for instructors assigns letter grades based on students' numerical grades.
+The letter grades for different numerical grades should be:
+Above 89, up to 100 - A
+
+
+
+Page 15, Q0021:
+Failed to extract complete question structure
+
+Question #:21
+Consider the following statements (I to V) about software testing:
+I. Can be applied to non-executable work products.
+
+ISTQB - ISTQB-CTFL
+14 of 273
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+II
+
+
+Page 16, Q0023:
+Failed to extract complete question structure
+
+Question #:23
+Which of the following is an example of tasks most associated with the test design activity?
+The project manager updates the project schedule as key test tasks are completed
+Test data, 
+
+
+Page 17, Q0024:
+Failed to extract complete question structure
+
+Question #:24
+Testing Quadrants, as a model, is effective in aligning stakeholders within Agile teams.
+Which of the following examples demonstrates this?
+Using Testing Quadrants, the test manager is 
+
+
+Page 17, Q0025:
+Failed to extract complete question structure
+
+Question #:25
+Which of the following statements describes regression testing?
+I. Retesting of a fixed defect
+II. Testing of an already tested program
+III. Testing of new functionality in a program
+IV
+
+
+Page 18, Q0026:
+Failed to extract complete question structure
+
+Question #:26
+A test status report SHOULD:
+Specify the impediments to carrying out the planned test activities in the reporting period and the 
+corresponding solutions put in place to remove them
+Be 
+
+
+Page 18, Q0027:
+Failed to extract complete question structure
+
+Question #:27
+Which of the following statements is true in regards to how the context of a project affects the testing process?
+The context of testing determines which testing techniques are appropri
+
+
+Page 19, Q0028:
+Failed to extract complete question structure
+
+Question #:28
+4 equivalence classes are given for integer values:
+0 < x <100
+100<= x <= 200
+200 < x < 500
+x >= 500
+Which of the following options represent correct set of data for valid equivalence c
+
+
+Page 19, Q0029:
+Failed to extract complete question structure
+
+Question #:29
+Given the following state model of sales order software:
+PLACED -> IN PRODUCTION
+IN PRODUCTION -> CANCELLED
+IN PRODUCTION -> SHIPPED
+SHIPPED -> INVOICED
+INVOICED -> CANCELLED
+CANCELLED 
+
+
+Page 20, Q0030:
+Failed to extract complete question structure
+
+Question #:30
+The following diagram displays the logical dependencies between requirements and the individual 
+requirement priorities. For example, "R2->R3" means that R3 is dependent on R2. Priority
+
+
+Page 20, Q0031:
+Failed to extract complete question structure
+
+Question #:31
+A company wants to reward each of its salespeople with an annual bonus that represents the sum of all the 
+bonuses accumulated for every single sale made by that salesperson. The bonus 
+
+
+Page 21, Q0032:
+Failed to extract complete question structure
+
+Question #:32
+Which of the following is an example of scenario-oriented acceptance criteria?
+The user should be able to provide three inputs to test the product - the Al model to be tested, the data 
+
+
+Page 22, Q0033:
+Failed to extract complete question structure
+
+Question #:33
+Which of the following statements is TRUE'?
+Unlike functional testing, non-fundional testing can only be applied to conventional systems, not 
+artificial intelligence-based system.
+Func
+
+
+Page 22, Q0034:
+Failed to extract complete question structure
+
+Question #:34
+
+ISTQB - ISTQB-CTFL
+23 of 273
+A.  
+B.  
+C.  
+D.  
+Use Scenario 1 “Happy Tomatoes” (from the previous question).
+Using the  technique (in its two-point variant), identify the set of inpu
+
+
+Page 23, Q0035:
+Failed to extract complete question structure
+
+Question #:35
+Which of the following statements about how different types of test tools support testers is true?
+The support offered by a test data preparation tool is often leveraged by testers to r
+
+
+Page 24, Q0036:
+Failed to extract complete question structure
+
+Question #:36
+Shripriya is defining the guidelines for the review process implementation in her company. Which of the 
+following statements is LEAST likely to have been recommended by her?
+Independen
+
+
+Page 25, Q0037:
+Failed to extract complete question structure
+
+Question #:37
+Which statement is true regarding confirmation testing and regression testing?
+Confirmation testing confirms the quality of the test being run while regression testing ensures that the 
+
+
+Page 25, Q0038:
+Failed to extract complete question structure
+
+Question #:38
+
+ISTQB - ISTQB-CTFL
+26 of 273
+A.  
+B.  
+C.  
+D.  
+Which of the following statements about decision tables are TRUE?
+I. Generally, decision tables are generated for low risk test items.
+
+
+
+Page 26, Q0039:
+Failed to extract complete question structure
+
+Question #:39
+In a two-hour uninterrupted test session, performed as part of an iteration on an Agile project, a heuristic 
+checklist was used to help the tester focus on some specific usability issu
+
+
+Page 27, Q0001:
+Failed to extract complete question structure
+
+Q1
+
+
+Page 27, Q0002:
+Failed to extract complete question structure
+
+Q2
+
+
+Page 27, Q0003:
+Failed to extract complete question structure
+
+Q3
+
+
+Page 27, Q0004:
+Failed to extract complete question structure
+
+Q4
+Answer: C
+Explanation
+The unscripted tests produced by the tester’s experience during the two-hour test session belong to the testing 
+quadrant Q3. The testing quadrants are a classification of te
+
+
+Page 28, Q0040:
+Failed to extract complete question structure
+
+Question #:40
+Which of the following statements about TDD, BDD and ATDD is TRUE?
+Refactonng is a practice that is an integral part of TDD and is applied both to tests and to code wntten 
+to satisfy t
+
+
+Page 29, Q0041:
+Failed to extract complete question structure
+
+Question #:41
+In which of the following cases you would NOT execute maintenance testing?
+Retirement of the software or system
+Modifications to a released software or system
+Migration of the system da
+
+
+Page 29, Q0042:
+Failed to extract complete question structure
+
+Question #:42
+Confirmation testing is performed after:
+a defect is fixed and after other tests do not find any side-effect introduced in the software as a result of 
+such fix
+a failed test, and aims 
+
+
+Page 30, Q0043:
+Failed to extract complete question structure
+
+Question #:43
+A minimum of 0 and a maximum of 40 points can be achieved in a Certified Tester Foundation examination. 
+With a score of 26 points to 36 points inclusive, the exam is considered "passed
+
+
+Page 30, Q0044:
+Failed to extract complete question structure
+
+Question #:44
+The fact that defects are usually not evenly distributed among the various modules that make up a software 
+application, but rather their distribution tend to reflect the Pareto princip
+
+
+Page 31, Q0045:
+Failed to extract complete question structure
+
+Question #:45
+Which of the following characterizations applies to a test tool used for the analysis of a developer's code prior 
+to its execution?
+Tool support for test design and implementation.
+Too
+
+
+Page 32, Q0046:
+Failed to extract complete question structure
+
+Question #:46
+A program is used to control a manufacturing line (turn machines on and off. start and stop conveyer belts, 
+add raw materials to the flow. etc.). Not all actions are possible at all ti
+
+
+Page 33, Q0047:
+Failed to extract complete question structure
+
+Question #:47
+The four test levels used in ISTQB syllabus are:
+
+
+... and 416 more errors
+
+
+Chinese PDF Errors: 116
+
+Page 1, Q0004:
+Failed to extract complete question structure
+
+问题编号：4
+以下哪个答案描述了采用基于经验的测试技术的一个原因？
+基于经验的测试技术比黑盒测试技术和白盒测试技术提供了更系统的覆盖标准。
+B. 基于经验的测试技术完全依赖测试人员过去的经验来设计测试用例。
+C. 基于经验的测试技术能够设计出通常比采用黑盒和白盒测试技术设计的测试用例更容易重现的测试用例。
+D. 基于经验的测试技术往往能够发现那些用黑盒测试和白盒测试技术可能难以发现的缺陷，并且通
+
+
+Page 3, Q0012:
+Failed to extract complete question structure
+
+问题编号：12
+以下关于测试工作量估算的陈述中，哪一项是错误的？
+一旦测试工作量得到估算，就可以确定资源并制定计划。
+店铺：学习小店66店铺：学习小店66
+
+B. 工作量估算可能不准确，因为被测试产品的质量未知。
+C. 工作量估算取决于项目的预算。
+D. 基于经验的估算属于估算技术之一。
+答案：C
+解释
+工作量估算不取决于项目的预算，而是取决于软件产品的范围、复杂性和质量以及测试活动。预算是一种
+
+
+Page 4, Q0018:
+Failed to extract complete question structure
+
+问题编号：18
+以下哪个陈述是正确的？
+A. 用户验收测试通常是自动化的，旨在验证用户故事的验收标准。
+用户故事的验收标准可以包含有关数据定义的详细信息，例如通过描述数据项的格式、允许的
+值和默认值。
+C. 用户验收标准应侧重于积极场景，而消极场景应予以排除
+D. 从用户故事的验收标准中得出的测试不在四个测试象限中的任何一个。
+答案：B
+解释
+用户故事的验收标准通常包含有关数据定义的详细规范，例
+
+
+Page 7, Q0028:
+Failed to extract complete question structure
+
+问题编号：28
+对于整数值给出了 4 个等价类：
+0 < x < 10
+100 小于等于 x 小于等于 20
+200 小于 x 小于 50
+x 大于或等于 50
+以下哪些选项代表了有效等价类划分的正确数据集？
+A. 50；100；200. 1000 
+B. 0.199、100.200、201.499、500；C. 0.50、
+100、150、200、350、500；D. 50、100、
+250；
+
+
+Page 9, Q0037:
+Failed to extract complete question structure
+
+问题编号：37
+关于确认测试和回归测试，以下哪个陈述是正确的？
+确认测试用于确认正在运行的测试的质量，而回归测试则确保在进行更改后软件仍能正常运行。
+B. 确认测试是一项可选活动，而回归测试则是不可妥协的。
+C. 确认测试旨在验证缺陷是否已解决，而回归测试则确保在进行更改后现有功能仍能正常运行。
+D. 在执行重新测试和回归测试期间，测试人员的参与至关重要。
+E. 在重新测试和回归测试期间，测试人
+
+
+Page 11, Q0004:
+Failed to extract complete question structure
+
+问题编号：4
+缺陷通常并非均匀地分布在构成软件应用程序的各个模块中，而是其分布往往遵循帕累托原则：
+A 是一个错误的传说
+B. 由被称为“测试会损耗”的测试原理来表达
+C. 由被称为“缺陷聚集”的测试原则来体现
+D. 通过被称为“缺陷预测”的测试原则来体现
+答案：C
+解释
+缺陷通常并非均匀分布于构成软件应用程序的各个模块中，而是其分布往往遵循帕累托原则，这一事实由被称为“缺陷聚集”的测
+试原则来
+
+
+Page 11, Q0047:
+Failed to extract complete question structure
+
+问题编号：47
+ISTQB 教程中使用的四个测试级别为：
+
+
+Page 11, Q0001:
+Failed to extract complete question structure
+
+1. 组件（单元）测试
+
+
+Page 11, Q0002:
+Failed to extract complete question structure
+
+2. 集成测试
+
+
+Page 11, Q0003:
+Failed to extract complete question structure
+
+3. 系统测试
+
+
+Page 15, Q0062:
+Failed to extract complete question structure
+
+问题编号：62
+发现软件保存文件所需的时间远远超过了规定的不到一秒的要求。经调查，发现在一个循环中存在不必要的检查，这拖慢了文
+件保存操作的速度。软件无法达到期望的响应时间，这是（性能）未达标的一个例子。
+这不是缺陷
+B. 缺陷
+C. 错误
+D. 失败
+答案：D
+解释
+故障是指组件或系统未能在规定限度内执行所需功能的事件。故障可被软件用户或其他利益相关者观察到。故障是由软件中
+的一个或多个缺陷引
+
+
+Page 19, Q0079:
+Failed to extract complete question structure
+
+问题编号：79
+请考虑以下在不同软件开发项目中识别出的风险示例
+由于用于生成预期工作负载的机器（负载注入器）硬件设备性能不佳，可能无法生成这些工作负载以运行性能测试。
+用户在使用网络应用程序时，其会话不会在用户经过系统管理员设定的一段不活动时间后失效。
+店铺：学习小店66店铺：学习小店66
+
+[iii]. 根据测试计划，当测试设计和分析活动应当开始时，测试团队将无法获得一份完备的需求规格说明（因
+
+
+Page 19, Q0080:
+Failed to extract complete question structure
+
+问题编号：80
+一款软件通过三个输入项来计算年度汽车税：
+- E；车辆的排放水平
+- P：车辆的功率
+-T 车辆类型
+P 的输入值可以是 15 到 350 之间的正整数。
+以下哪个答案包含了一个正确的 P 输入边界值列表？
+店铺：学习小店66店铺：学习小店66
+
+一万四千三百五十一
+B. 14、15、350、351
+C. 15350
+D. 517550
+答案：B
+解释
+对于 P 输入的正确边界值
+
+
+Page 22, Q0091:
+Failed to extract complete question structure
+
+问题编号：91
+以下关于语句测试的选项中，哪个是正确的？
+100% 的语句覆盖率确保测试对象中不再存在缺陷。
+B. 100% 语句覆盖率确保了每两个语句之间的每一种转换至少被执行过一次。
+C. 100% 的语句覆盖率确保程序中不存在不可达的部分（死代码）。
+D. 100% 的语句覆盖率是系统测试的一个有用的退出标准。
+答案：C
+
+
+Page 23, Q0095:
+Failed to extract complete question structure
+
+问题编号：95
+在敏捷（迭代增量）开发模型的背景下，以下关于测试的陈述哪一项是正确的？
+A. 单元测试和验收测试是确保系统按预期运行的最重要的测试。
+B. 每一轮测试都必须完全结束，新的开发迭代才能开始。
+C. 每当向现有系统添加新的增量时，都需要进行回归测试。D. 只执行某些类型的非功能性测
+试和探索性测试。
+答案：C
+解释
+在敏捷（迭代增量）开发模型的背景下，测试被整合到开发流程中，并在整个
+
+
+Page 23, Q0009:
+Failed to extract complete question structure
+
+问题编号：9
+店铺：学习小店66店铺：学习小店66
+
+鉴于以下示例中的进入和退出标准： 
+
+
+Page 23, Q0001:
+Failed to extract complete question structure
+
+1.已达到规定的代码覆盖率水平 
+
+
+Page 23, Q0002:
+Failed to extract complete question structure
+
+2.测试自动化工具已安装并正确配置。 
+
+
+Page 23, Q0003:
+Failed to extract complete question structure
+
+3.未解决缺陷的数量在预定义的限度之内。 
+
+
+Page 23, Q0004:
+Failed to extract complete question structure
+
+4.性能测试环境已搭建完成并可供使用。 
+
+
+Page 23, Q0005:
+Failed to extract complete question structure
+
+5.用户故事已定义了恰当的验收标准 
+
+
+Page 24, Q0002:
+Failed to extract complete question structure
+
+2. 测试自动化工具已安装并正确配置。
+
+
+Page 24, Q0004:
+Failed to extract complete question structure
+
+4. 性能测试环境已搭建完成并可供使用。
+
+
+Page 24, Q0005:
+Failed to extract complete question structure
+
+5. 用户故事已定义了恰当的验收标准
+退出标准：
+这些是在测试结束前应当满足的条件。
+示例：
+
+
+Page 24, Q0001:
+Failed to extract complete question structure
+
+1. 已达到规定的代码覆盖率水平
+店铺：学习小店66店铺：学习小店66
+
+
+Page 24, Q0003:
+Failed to extract complete question structure
+
+
+3. 未解决缺陷的数量在预先设定的限度之内。
+
+
+Page 24, Q0006:
+Failed to extract complete question structure
+
+6. 测试预算（ISTQB 非营利协会）已花完，项目赞助方承担不再进行测试的风险。
+根据 ISTQB 认证测试员基础级（CTFL）v4.0 教学大纲，这些标准有助于有效管理测试过程#6†source#。 
+参考文献：
+认证测试员基础级别 v4.0
+ISTQB 基础级大纲 4.0（2023 年）
+
+
+Page 26, Q0107:
+Failed to extract complete question structure
+
+问题编号：107
+店铺：学习小店66店铺：学习小店66
+
+一家软件开发公司大力投资工具以支持整个软件开发生命周期，包括测试。他们拥有一款工具，
+能够实现构建的自动化创建和安装，以及后续各类自动化测试的执行。关于这种测试工具，以下
+哪一项陈述是正确的？
+这是一个协作工具的示例。
+B. 这是一个测试实施工具的示例
+C. 这是与 DevOps 相关的工具的一个示例。
+D. 这是一个自动化单元测试工具的
+
+
+Page 28, Q0117:
+Failed to extract complete question structure
+
+问题编号：117
+您正在测试一个电子商务系统，该系统偶尔会出现无法正确管理客户购物车的问题。您已向开发经理和开发团队强调了这一
+情况的紧迫性，而他们
+店铺：学习小店66店铺：学习小店66
+
+认识到解决根本缺陷的优先性。开发团队正在等待更多信息，您将在缺陷报告中提供这些信息。以下是一份典型的缺陷报告中
+通常包含的项目：
+
+
+Page 28, Q0001:
+Failed to extract complete question structure
+
+1. 预期结果
+
+
+Page 28, Q0002:
+Failed to extract complete question structure
+
+2. 实际结果
+
+
+Page 28, Q0003:
+Failed to extract complete question structure
+
+3. 解决这个问题的紧迫性和优先性
+
+
+Page 28, Q0004:
+Failed to extract complete question structure
+
+4. 缺陷报告的日期和作者
+
+
+Page 29, Q0118:
+Failed to extract complete question structure
+
+问题编号：118
+以下哪一项正确地代表了测试先行的方法？
+A. 先重构代码，然后编写并运行测试。
+B. 应用程序的行为以“给定/当/那么”的格式编写，然后编写并运行测试。
+C. 测试源自验收标准，运行测试以检查代码是否通过这些测试。
+首先测试会失败，然后编写代码以通过测试，如此反复迭代。
+店铺：学习小店66店铺：学习小店66
+
+Answer: D
+
+
+Page 29, Q0012:
+Failed to extract complete question structure
+
+问题编号：12
+ST 是一家软件测试机构，其使用测试知识库。对 ST 知识库的访问权限可以是完全访问或有限访问。访问级别根据 ST 认证和
+测试经验确定，具体如下：
+
+
+Page 29, Q0001:
+Failed to extract complete question structure
+
+1. 如果通过 ST 认证，但测试经验不足 5 年——允许有限访问
+
+
+Page 29, Q0002:
+Failed to extract complete question structure
+
+2. 如通过 ST 认证，具有 5 至 10 年测试经验——可获得全面访问权限
+店铺：学习小店66店铺：学习小店66
+
+
+Page 30, Q0125:
+Failed to extract complete question structure
+
+问题编号：125
+以下选项中，哪一个最准确地描述了“测试”和“调试”这两种活动？ 
+测试会触发由软件缺陷导致的故障，而调试则涉及查找故障（缺陷）的原因、分析这些原因并予以消除。
+B. 测试会触发由软件缺陷导致的故障，而调试则涉及查找故障（缺陷）的原因、分析这些原因并重现故障。
+C. 测试会发现由软件错误导致的缺陷，而调试则致力于找出缺陷的原因，分析这些原因，并予以消除。
+D. 测试会触发由软件错
+
+
+Page 36, Q0014:
+Failed to extract complete question structure
+
+问题编号：14
+以下关于语句覆盖的陈述，哪一项是正确的？
+达到 90% 的语句覆盖率意味着达到了 90% 的分支覆盖率。
+达到 100% 的语句覆盖率可确保代码中的任何变量在使用前均已初始化。
+C. 实现 100% 的语句覆盖率意味着实现了 100% 的分支覆盖率
+D. 达到 80% 的语句覆盖率意味着代码中 80% 的可执行语句都已得到执行。
+答案：D
+解释
+语句覆盖率衡量的是测试套件执行的可
+
+
+Page 37, Q0146:
+Failed to extract complete question structure
+
+问题编号：146
+您正在测试一种用于机动车的系统，该系统在倒车时会向驾驶员发出障碍物警告。输出由一系列 LED 灯（绿、黄、红）
+提供，每种颜色的灯根据明确的条件点亮。
+以下摘要描述了其功能：
+•10 米内有物体，绿色 LED 灯亮。
+•5 米范围内有物体，黄色 LED 灯亮起。
+• 距离 1 米以内的物体，红色 LED 灯亮起。
+将灵敏度模式设置为“开”，当物体在 1 米范围内时，只有红色 L
+
+
+Page 37, Q0148:
+Failed to extract complete question structure
+
+问题编号：148
+贵组织的测试策略指出，使用多种方法来估算测试工作量是可取的。您负责估算下一个项目的测试
+工作量。根据历史数据，开发与测试工作量之比为 5:3。
+初步估计开发工作需要 450 个人工日。
+以下选项中，哪一个与基于比率的方法估算的测试工作量相对应？
+750 人日
+B. 180 人日
+C. 720 人日
+D. 270 人日
+店铺：学习小店66店铺：学习小店66
+
+答案：D
+解释
+全面
+
+
+Page 42, Q0169:
+Failed to extract complete question structure
+
+问题编号：169
+以下哪一项陈述不能说明测试如何有助于提高质量？
+设计合理的测试通过后能降低系统中的风险水平。
+B. 软件测试表明不存在缺陷。
+C. 软件测试能发现缺陷，这些缺陷可用于改进开发活动。
+D. 在实施系统之前对需求规格进行审查可以提高质量。
+答案：B
+解释
+软件测试并不能证明软件没有缺陷，而是证明软件存在缺陷或符合规定的功能要求。测试永远
+无法证明软件是无缺陷的，因为不可能测试软件的
+
+
+Page 43, Q0172:
+Failed to extract complete question structure
+
+问题编号：172
+您正在为一个用户故事编写测试用例。
+作为客户，我希望能够在特定日期预订 ISTQB 考试，以便我能选择自己的考试时段并支付正确的费用，包括任何折扣。
+此项目的验收标准为：
+
+
+Page 43, Q0001:
+Failed to extract complete question structure
+
+1. 显示的日期应从当前日期起至未来两年。
+
+
+Page 43, Q0002:
+Failed to extract complete question structure
+
+2. 最初，每天应有 10 个时间段可供选择，每个时间段 1 小时，从格林尼治标准时间上午 8 点开始。
+
+
+Page 43, Q0003:
+Failed to extract complete question structure
+
+3. 最多 5 人应能选择一个时间段，之后该时间段应不可再选。
+
+
+Page 44, Q0174:
+Failed to extract complete question structure
+
+问题编号：174
+鉴于以下的评论类型和评论特征：
+a. 代码审查（或：同伴审查）
+b. 操作指南
+c. 技术评审
+店铺：学习小店66店铺：学习小店66
+
+d. 检查
+
+
+Page 44, Q0001:
+Failed to extract complete question structure
+
+1.正式的
+
+
+Page 44, Q0002:
+Failed to extract complete question structure
+
+2.非正式的
+
+
+Page 44, Q0003:
+Failed to extract complete question structure
+
+3.目的包括评估所审查工作产品的质量以及产生新的想法（例如，集思广益提出解决方案）
+
+
+... and 66 more errors

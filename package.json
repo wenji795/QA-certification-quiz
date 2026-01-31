@@ -6,7 +6,10 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "parse:istqb": "tsx scripts/parse-istqb-pdf.ts",
+    "parse:istqb:v2": "tsx scripts/parse-istqb-pdf-v2.ts",
+    "debug:pdf": "tsx scripts/debug-pdf.ts"
   },
   "dependencies": {
     "next": "^14.0.0",
@@ -19,8 +22,10 @@
     "@types/react": "^18.2.0",
     "@types/react-dom": "^18.2.0",
     "autoprefixer": "^10.4.16",
+    "pdf-parse": "^1.1.4",
     "postcss": "^8.4.32",
     "tailwindcss": "^3.3.6",
+    "tsx": "^4.21.0",
     "typescript": "^5.3.0"
   }
 }
