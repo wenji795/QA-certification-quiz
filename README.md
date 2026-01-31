@@ -318,6 +318,28 @@ npm run lint
 
 示例考试位于 `public/content/exams/istqb-ctfl-v4/`，可以作为添加新考试的参考模板。
 
+## 📊 当前题目状态
+
+### ISTQB CTFL v4 题目库
+- **总题目数**: 399题（目标）
+- **已解析**: 389题（97.5%）
+- **完整题目**: 313题（英文选项完整）
+- **状态**: ✅ 大部分题目已可用，剩余10题因PDF格式特殊需要手动处理
+
+### 题目文件位置
+- `public/content/exams/istqb-ctfl-v4/questions.en.json` - 英文题目（1.1MB）
+- `public/content/exams/istqb-ctfl-v4/questions.zh.json` - 中文题目（1.1MB）
+
+### PDF解析脚本
+- **脚本**: `scripts/parse-istqb-pdf-v3.ts`
+- **运行**: `npm run parse:istqb:v3`
+- **解析报告**: `parse-report-v3.txt`（包含解析失败的题目详情）
+
+### 使用说明
+1. 题目文件已自动生成在 `public/content/exams/istqb-ctfl-v4/` 目录
+2. 启动应用后即可使用这389题进行练习和考试
+3. 如需补充剩余10题，可查看 `parse-report-v3.txt` 了解失败原因，然后手动添加
+
 ## 🔧 项目特性
 
 ### 架构设计

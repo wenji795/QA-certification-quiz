@@ -1,0 +1,1273 @@
+ISTQB PDF Parse Report V3
+==================================================
+Generated: 2026-01-31T01:45:31.038Z
+
+English PDF Errors: 86
+
+Q0004:
+Failed to extract complete question structure
+Question #:4
+Which of the following answers describes a reason for adopting experience-based testing techniques?
+Experience-based test techniques provide more systematic coverage cnteria than black-box and white-
+box test techniques
+Experience-based test techniques completely rely on the tester's pa
+
+
+Q0006:
+Failed to extract complete question structure
+Question #:6
+You are a test manager responsible for implementing risk-based testing in your organization which deals with 
+software in the healthcare domain. You are writing a handbook of various product risk mitigation options. 
+Which ONE of the following options correctly represent the correct mit
+
+
+Q0014:
+Failed to extract complete question structure
+Question #:14
+Which TWO of the following are benefits of continuous integration?
+I. Allows earlier detection and easier root cause analysis of integration problems and conflicting changes.
+II. Removes the need for manual test analysis, design and execution.
+Hi. Removes the dependency on automated re
+
+
+Q0034:
+Failed to extract complete question structure
+Question #:34
+
+A.  
+B.  
+C.  
+D.  
+Use Scenario 1 “Happy Tomatoes” (from the previous question).
+Using the  technique (in its two-point variant), identify the set of input Boundary Value Analysis (BVA)
+values that provides the HIGHEST coverage.
+{7,8,21,22,29,30}
+{7,8,22,23,29,30}
+{6,7,8,21,22,29,31}
+
+
+Q0038:
+Failed to extract complete question structure
+Question #:38
+
+A.  
+B.  
+C.  
+D.  
+Which of the following statements about decision tables are TRUE?
+I. Generally, decision tables are generated for low risk test items.
+II. Test cases derived from decision tables can be used for component tests.
+III. Several test cases can be selected for each colu
+
+
+Q0043:
+Failed to extract complete question structure
+Question #:43
+A minimum of 0 and a maximum of 40 points can be achieved in a Certified Tester Foundation examination. 
+With a score of 26 points to 36 points inclusive, the exam is considered "passed", with 37 points or higher it is 
+"passed with distinction" and with less than 26 points the examina
+
+
+Q0045:
+Failed to extract complete question structure
+Question #:45
+Which of the following characterizations applies to a test tool used for the analysis of a developer's code prior 
+to its execution?
+Tool support for test design and implementation.
+Tool support for static testing.
+Tool support for test execution and logging.
+Tool support for performan
+
+
+Q0050:
+Failed to extract complete question structure
+Question #:50
+Which of the following is NOT a typical debugging activity when a failure is triggered by dynamic testing?
+Fixing the cause
+Reproducing the failure
+Diagnosing the root cause
+
+D.  
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+Adding new test cases
+Answer: D
+
+
+Q0059:
+Failed to extract complete question structure
+Question #:59
+Which of the following statements about Experience Based Techniques (EBT) is correct?
+EBT use tests derived from the test engineers' previous experience with similar technologies.
+EBT is based on the ability of the test engineer to implement various testing techniques.
+
+C.  
+D.  
+A.  
+
+
+
+Q0066:
+Failed to extract complete question structure
+Question #:66
+Exploratory testing is an experience-based test technique
+
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+Where a developer and a tester work together on the same workstation while the developer actively 
+writes code, the tester explores the code to find defects.
+That can be organised into se
+
+
+Q0068:
+Failed to extract complete question structure
+Question #:68
+
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+Which ONE of the following is a GOOD testing practice that is INDEPENDENT of the chosen SDLC 
+(Software Development Life Cycle) model?
+Testers are involved in reviewing work products as soon as the final version of this documentation is 
+availab
+
+
+Q0070:
+Failed to extract complete question structure
+Question #:70
+
+A.  
+B.  
+C.  
+D.  
+For each test case to be executed, the following table specifies its dependencies and the required configuration 
+of the test environment for running such test case:
+Assume that C0NF1 is the initial configuration of the test environment Based on this assumption, wh
+
+
+Q0071:
+Failed to extract complete question structure
+Question #:71
+
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+For a given set of test-cases, which of the following is a benefit of running these tests with a test automation 
+tool?
+Test coverage is increased
+The total cost of the test project always decreases
+The time spent on repetitive tasks is reduced
+The number
+
+
+Q0072:
+Failed to extract complete question structure
+Question #:72
+The following state diagram is given as basis for state transition testing and contains only valid transitions:
+Explanation of the state diagram: States are depicted as nodes. The initial state is I, the final state is F. A state 
+transition is depicted as a directed arrow with the ini
+
+
+Q0074:
+Failed to extract complete question structure
+Question #:74
+The following sentences refer to the 'Standard for Software Test Documentation' specification (IEEE 829).
+Which sentence is correct?
+Any deviation from this standard should be approved by management, marketing & development
+Most test documentation regimes follow this spec to some degre
+
+
+Q0087:
+Failed to extract complete question structure
+Question #:87
+A software application incorrectly provided customers discounts of 50% off their total purchases if the 
+purchases exceeded S100. It was discovered through an audit that the discount should have been only 5% off 
+these purchases. A root cause analysis uncovered that the requirements In
+
+
+Q0090:
+Failed to extract complete question structure
+Question #:90
+Which ONE of the following elements is TYPICALLY  part of a ?NOTtest progress report
+Obstacles and their workarounds
+A detailed assessment of product quality
+Test metrics to show the current status of the test process
+New or changed risks
+
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+Answer
+
+
+Q0092:
+Failed to extract complete question structure
+Question #:92
+Which of the following is an INCORRECT statement about the benefit of traceability between the test basis 
+and test work products?
+Traceability may be required by IT governance rules
+Traceability may help evaluate the extent of test coverage
+Traceability may allow testing to be auditab
+
+
+Q0094:
+Failed to extract complete question structure
+Question #:94
+What is 'Component Testing'?
+Integration Testing
+Functional testing
+
+C.  
+D.  
+A.  
+B.  
+C.  
+Experience-based testing
+A test level
+Answer: D
+Explanation
+Component testing is a test level. A test level is a group of test activities that are organized and managed 
+together based on some
+
+
+Q0097:
+Failed to extract complete question structure
+Question #:97
+In branch testing, what is the significance of a conditional branch in a software program?
+It indicates a decision point where the program can follow different paths based on specific conditions.
+
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+It marks a point where the program's execution will te
+
+
+Q0099:
+Failed to extract complete question structure
+Question #:99
+
+A.  
+B.  
+C.  
+D.  
+Given the following examples of entry and exit criteria:
+1.A defined level of code coverage has been achieved
+2.The test automation tool has been installed and properly configured
+3.The number of unresolved defects is within the predefined limit
+4.The performance t
+
+
+Q0103:
+Failed to extract complete question structure
+Question #:103
+The following requirement is given “Set X to be the sum of Y and Z”.
+All the following four implementations have bugs.
+Which one of the following bugs can be caught by Static Analysis?
+int x = 1.
+int y = 2.
+int y = 3.
+X = y=z;
+int x = 1.
+int y = 2.
+int z = 3.
+X = z-y
+int x = 1.
+Int y 
+
+
+Q0105:
+Failed to extract complete question structure
+Question #:105
+
+A.  
+B.  
+C.  
+D.  
+Given the following priorities and dependencies for these test cases:
+Which of the following test execution schedules BEST takes into account the priorities and technical and 
+logical dependencies?
+TC1 - TC3 - TC2 - TC4 - TC6 - TC5
+TC3 - TC4 - TC2 - TC6 - TC1 - TC
+
+
+Q0107:
+Failed to extract complete question structure
+Question #:107
+
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+A software development company invests heavily in tools to support the entire software development 
+lifecycle, including testing. They have a tool that allows automated creation and installation of builds and 
+subsequent execution of various ty
+
+
+Q0110:
+Failed to extract complete question structure
+Question #:110
+The following 4 equivalence classes are given:
+Which of the following alternatives includes correct test values for x. based on equivalence partitioning?
+-100; 100:1000; 1001
+
+B.  
+C.  
+D.  
+A.  
+-500; 0; 100; 1000
+-99; 99:101; 1001
+-1000; -100; 100; 1000
+Answer: D
+Explanation
+The que
+
+
+Q0118:
+Failed to extract complete question structure
+Question #:118
+Which of the following correctly represents a test first approach?
+Code is refactored first then tests are written and run
+Application behaviour is written in Given/When/then format and tests are then written and run
+Tests are derived from acceptance criteria and run to check that the
+
+
+Q0120:
+Failed to extract complete question structure
+Question #:120
+Which of the following activities are part of test planning?
+I) Setting the entry and exit criteria
+II) Determining the validity of bug reports
+III) Determining the number of resources required
+IV) Determining the expected result for test cases
+I. IV
+I. III
+
+C.  
+D.  
+A.  
+B.  
+C.  
+D
+
+
+Q0126:
+Failed to extract complete question structure
+Question #:126
+Which of the following BEST describes a test summary report for executive-level employees
+The report is detailed and includes a status summary of defects by priority or budget
+
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+The report is detailed and includes specific information on defects and t
+
+
+Q0130:
+Failed to extract complete question structure
+Question #:130
+
+A.  
+B.  
+C.  
+D.  
+A Test Manager conducts risk assessment for a project. One of the identified risks is: The sub-contractor may 
+fail to meet his commitment". If this risk materializes. it will lead to delay in completion of testing required 
+for the current cycle.
+Which of the fol
+
+
+Q0138:
+Failed to extract complete question structure
+Question #:138
+
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+Which the following options cover the test types performed during typical system testing phase:of 
+I. Usability
+II Requirements based scenarios
+III Testing parts of the code in isolation
+IV Correct order of parameters in API calls
+I, Ill
+I. II
+II. IV
+III
+
+
+Q0148:
+Failed to extract complete question structure
+Question #:148
+Your organization's test strategy states that it is desirable to use more than one method for estimating test 
+. You are responsible for estimating test effort for the next project. Based on historical data, the effort
+ is .development-to-test effort ratio5:3
+The initial estimate for 
+
+
+Q0154:
+Failed to extract complete question structure
+Question #:154
+Which of the following statements about traceability is FALSE?
+Traceability between test basis items and the test cases designed to cover them, makes it possible to 
+determine which test basis items have been covered by the executed test cases.
+Traceability between test basis items an
+
+
+Q0157:
+Failed to extract complete question structure
+Question #:157
+An application is subjected to a constant load for an extended period of time as part of a performance test 
+While running this test, the response time of the application steadily slows down, which results in a 
+requirement not being met This slowdown is caused by a memory leak where 
+
+
+Q0159:
+Failed to extract complete question structure
+Question #:159
+Which of the following statements is CORRECT about the value added by a tester to release planning?
+The tester estimates the testing effort for individual iterations
+The tester writes acceptance criteria
+The tester breaks down user stories into smaller testing tasks
+
+D.  
+A.  
+B.  
+C.
+
+
+Q0164:
+Failed to extract complete question structure
+Question #:164
+Which of the following activities is NOT a pan of the fundamental testing process?
+Archiving automation code
+Test status reporting
+Test process improvement
+
+D.  
+A.  
+B.  
+C.  
+D.  
+Build release and maintenance
+Answer: D
+Explanation
+The fundamental testing process includes activities
+
+
+Q0166:
+Failed to extract complete question structure
+Question #:166
+
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+Which of the following is not an example of a typical content of a test completion report for a test project?
+The additional effort spent on test execution compared to what was planned
+The unexpected test environment downtime that resulted in s
+
+
+Q0168:
+Failed to extract complete question structure
+Question #:168
+Determining the schedule for each testing activity and test milestones for a test project, using activity 
+estimates, available resources, and other constraints is a typical task performed during
+Test execution
+Test design.
+Test analysis.
+
+D.  
+A.  
+B.  
+C.  
+D.  
+Test planning
+Answer
+
+
+Q0172:
+Failed to extract complete question structure
+Question #:172
+You are working on creating test cases for a user story -
+As a customer, I want to be able to book an ISTQB exam for a particular date, so that I can find choose my 
+time slot and pay the correct amount, including discounts, if any.
+The acceptance criteria for this :
+1. The dates show
+
+
+Q0178:
+Failed to extract complete question structure
+Question #:178
+Which of the following software development models BEST exemplifies a model that does NOT support the 
+principle of early testing?
+The iterative development model
+The V-model
+
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+The Waterfall model
+The incremental development model
+Answer: C
+Explanation
+The
+
+
+Q0181:
+Failed to extract complete question structure
+Question #:181
+Which of the following statements BEST describes how test cases are derived from a use case?
+Test cases are derived based on non-functional requirements such as usability
+Test cases are created using white-box test techniques to execute scenarios of use cases
+Test cases are derived ba
+
+
+Q0185:
+Failed to extract complete question structure
+Question #:185
+Which of the following statements best describe Behavior-Driven Development (BDD)?
+A collaborative approach that allows every stakeholder to contribute to how the software component 
+must behave.
+Expresses the behavior of an application with test cases written in Given When Then forma
+
+
+Q0190:
+Failed to extract complete question structure
+Question #:190
+
+A.  
+B.  
+C.  
+D.  
+Which of the following statements are true?
+1. Early and frequent feedback helps to avoid requirements misunderstanding.
+2. Early feedback allows teams to do more with less.
+3. Early feedback allows the team to focus on the most Important features.
+4. Early and fr
+
+
+Q0201:
+Failed to extract complete question structure
+Question #:201
+Which of the following is a test-first approach, where tests that express a shared understanding from 
+stakeholders of how the application is expected to work, are first written in business-readable language 
+(following the Given/When/Then format), and then made executable to drive de
+
+
+Q0204:
+Failed to extract complete question structure
+Question #:204
+Consider the following user story about an e-commerce website's registration feature that only allows 
+registered users to make purchases ; As a new user, I want to register to the website, so that I can start 
+shopping online"
+The following are some of the acceptance criteria defined
+
+
+Q0207:
+Failed to extract complete question structure
+Question #:207
+For a mandatory input field "ZIP code" the following rules are given:
+1 - The valid ZIP code format is 5 numeric digits.
+2 - The code has to exist in the post office's official ZIP code list
+Using equivalence classes partitioning, how many test cases are required to test this field?
+8
+
+
+Q0212:
+Failed to extract complete question structure
+Question #:212
+Which of the following statements about test estimation approaches is CORRECT?
+The Wideband Delphi estimation technique is an example of the risk-based approach
+The Wideband Delphi estimation technique is an example of the expert-based approach
+
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+Bumdown c
+
+
+Q0214:
+Failed to extract complete question structure
+Question #:214
+
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+Given the following User Story: "As an online customer, I would like to be able to cancel the purchase of an 
+individual item from a shopping list so that it only displays the relevant items, in less than 1 second", which of 
+the following can be co
+
+
+Q0215:
+Failed to extract complete question structure
+Question #:215
+From a testing perspective, configuration management
+Allows the expected results to be compared with the actual results.
+Allows the tracking of all changes to versions of the testware.
+
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+Includes all activities that direct and control an organisation with 
+
+
+Q0217:
+Failed to extract complete question structure
+Question #:217
+The following chart represents metrics related to testing of a project that was competed. Indicate what is 
+represented by tie lines A, B and the axes X.Y
+
+A.  
+B.  
+C.  
+D.  
+A)
+B)
+C)
+D)
+Option A
+Option B
+Option C
+Option D
+
+A.  
+B.  
+C.  
+D.  
+Answer: D
+Explanation
+Option D correctly
+
+
+Q0219:
+Failed to extract complete question structure
+Question #:219
+
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+You are testing the download process of a mobile phone application.
+For which to the following capabilities to the system you need to design a nonfunctional test?
+It was easy to locate, download and install the application
+The application was c
+
+
+Q0221:
+Failed to extract complete question structure
+Question #:221
+
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+Which of the following is a key characteristic of informal reviews?
+Kick-off meeting
+Low cost
+Individual preparation
+Metrics analysis
+Answer: B
+Explanation
+A key characteristic of informal reviews is low cost. Informal reviews are a type of rev
+
+
+Q0226:
+Failed to extract complete question structure
+Question #:226
+During which review process activity are the exit criteria for an inspection defined?
+Review Initiation
+Planning
+Communication and analysis
+Fixing and reporting
+
+A.  
+B.  
+C.  
+D.  
+Answer: B
+
+
+Q0233:
+Failed to extract complete question structure
+Question #:233
+
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+Which of the following statements refers to a good testing practice that applies to all software development 
+lifecycles?
+Each test level should have its own specific test objectives that should be consistent with the software 
+development life
+
+
+Q0240:
+Failed to extract complete question structure
+Question #:240
+Given the following user story for the development of an online shoe store:
+"As a customer, I want to be able to filter shoes by color so that I see, for example, only red shoes in the 
+selection."
+Which of the following positive test cases BEST fits to the user story?
+Precondition: H
+
+
+Q0241:
+Failed to extract complete question structure
+Question #:241
+Which ONE of the following options is NOT a test objective?
+Verifying whether specified requirements have been fulfilled
+Triggering failures and finding defects
+Finding errors
+
+D.  
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+Validating whether the test object is complete and works as exp
+
+
+Q0243:
+Failed to extract complete question structure
+Question #:243
+You are responsible for applying the correct technique for a review of the requirements document for a 
+project to develop a new software application. You identify the reviewers and the required roles, including the 
+meeting leader, who is the requirements document author, and a separ
+
+
+Q0245:
+Failed to extract complete question structure
+Question #:245
+After being in operation for many years, a document management system must be decommissioned as it has 
+reached its end of life. This system will not be replaced by any other new system. A legal obligation provides 
+that all documents within the system must be kept for at least 20 yea
+
+
+Q0254:
+Failed to extract complete question structure
+Question #:254
+Given the following review process main activities and specific review activities:
+a.Planning
+b.Initiate review
+c.Issue communication and analysis
+d.Fixing and reporting
+1.Creating defect reports
+2.Estimating effort and timeframe
+3.Recording updated status of defects
+4.Selecting the p
+
+
+Q0257:
+Failed to extract complete question structure
+Question #:257
+
+A.  
+B.  
+C.  
+D.  
+A program got 100% decision coverage in a test. Which of the following statements is then guaranteed to be 
+true?
+Every executable statement Is covered.
+Every output equivalence class has been tested.
+Every input equivalence class has been tested.
+The "dead" code 
+
+
+Q0261:
+Failed to extract complete question structure
+Question #:261
+Match each objective to the correct test level
+Objective:
+A)Verifying whetherthe functionalandnon-functlonalbehaviorsof the system are as designed andspecified.
+B)Verifying whetherthe functionalandnon-functlonalbehaviorsof the interfaces are as designed.
+C)Verifying whetherthe functio
+
+
+Q0265:
+Failed to extract complete question structure
+Question #:265
+Which activity is NOT documented in a test plan?
+Defining the quality assurance approach
+Defining the test approach
+
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+Selecting the metrics for test monitoring
+Setting the budget for the test activities
+Answer: D
+
+
+Q0267:
+Failed to extract complete question structure
+Question #:267
+You are testing the latest version of an air-traffic control system prior to production deployment using 
+exploratory testing. After following an unusual sequence of input steps, the system crashes. After the crash, 
+you document a defect report with the following information:
+•Title:
+
+
+Q0269:
+Failed to extract complete question structure
+Question #:269
+What role in a formal or technical review should mediate between different opinions to ensure an effective 
+review?
+Scribe (or recorder)
+Manager
+
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+Moderator (or facilitator)
+Reviewer
+Answer: C
+
+
+Q0273:
+Failed to extract complete question structure
+Question #:273
+Which of the following is a typical product risk?
+Poor usability of the software
+A problem in the code developed by a 3rd party
+Low quality of the configuration data, test data and tests
+Problem in defining the right requirements
+
+A.  
+B.  
+C.  
+D.  
+Answer: A
+Explanation
+A typical pr
+
+
+Q0277:
+Failed to extract complete question structure
+Question #:277
+
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+Consider an estimation session in which a six-member Agile team (Memb1..... Memb6) uses the planning 
+poker technique to estimate a user story (in story points). The team members will use a set of cards with the 
+following values: 1,2, 3,5, 8,1
+
+
+Q0278:
+Failed to extract complete question structure
+Question #:278
+How can testing contribute to higher quality?
+Testing help to measure the quality of software.
+Testing ensures that remaining defects are documented.
+Testing removes errors in the software.
+
+D.  
+A.  
+B.  
+C.  
+D.  
+Testing eliminates the risk with software.
+Answer: A
+Explanation
+Test
+
+
+Q0293:
+Failed to extract complete question structure
+Question #:293
+Which of the following statements about independent testing is WRONG?
+Independent testing is necessary because developers don't know any testing.
+Independent testing is best suited for the system test level.
+A certain degree of independence makes the tester more effective at finding d
+
+
+Q0298:
+Failed to extract complete question structure
+Question #:298
+
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+A requirement specifies that a certain identifier (ID) must be between 5 and 10 characters long, must contain 
+only alphanumenc characters, and its first character must be a letter As a tester, you want to apply one-
+dimensional equivalence par
+
+
+Q0306:
+Failed to extract complete question structure
+Question #:306
+You are working in an agile team on the creation of software for use in robotic assistance systems that support 
+industrial manufacturing processes. You are currently in the effort estimation phase using planning poker. In 
+the current sprint, three user stories are to be implemented:
+
+
+Q0310:
+Failed to extract complete question structure
+Question #:310
+
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+An agile software development organization has recently hired a senior tester. The organization has 
+distributed teams spread across time zones. They need to share test status with various stakeholders including 
+upper management and customers 
+
+
+Q0313:
+Failed to extract complete question structure
+Question #:313
+A typical objective of testing is to
+Determine the most appropriate level of detail with which to design test cases.
+Verify the compliance of the test object with regulatory requirements.
+Plan test activities in accordance with the existing test policy and test strategy
+Verify the cor
+
+
+Q0315:
+Failed to extract complete question structure
+Question #:315
+The tests at the bottom layer of the test pyramid:
+run faster than the tests at the top layer of the pyramid
+
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+cover larger pieces of functionalities than the tests at the top layer of the pyramid
+are defined as 'Ul Tests' or 'End-
+
+
+Q0318:
+Failed to extract complete question structure
+Question #:318
+
+A.  
+B.  
+C.  
+D.  
+Which of the following statements about re-testing and regression testing are TRUE?
+I Re-testing should be performed after a defect is fixed.
+II Regression testing should always be performed after a defect is fixed.
+III. Re-testing and regression testing may be pe
+
+
+Q0338:
+Failed to extract complete question structure
+Question #:338
+Which ONE of the following statements about acceptance testing is NOT correct?
+Testing of disaster recovery and backup/restore is usually NOT part of acceptance testing.
+The customers or system users are often responsible for the acceptance testing.
+The main goal of acceptance testing
+
+
+Q0343:
+Failed to extract complete question structure
+Question #:343
+Consider the following list of possible benefits of retrospectives (A to D):
+Team bonding and learning
+Increased test effectiveness/efficiency
+Improved quality of the test basis
+Better cooperation between development and testing
+... and the list of possible characteristics of retrospe
+
+
+Q0351:
+Failed to extract complete question structure
+Question #:351
+An e-commerce site accepts credit cards for processing the payment. The payment processing form has a field 
+for the amount of money to be deducted. The minimum amount of money that can be processed is $10. The 
+credit cards have a limit of $5,000 (Five Thousand). Assume that only int
+
+
+Q0353:
+Failed to extract complete question structure
+Question #:353
+Which of the following are valid testing principles?
+I) Exhaustive testing is in general impossible.
+II) Exhaustive testing should be executed for code intended to be reused.
+III) Testing may guarantee that a program is correct.
+IV) Testing cannot guarantee that a program is correct.
+
+
+
+Q0358:
+Failed to extract complete question structure
+Question #:358
+A system computes prices for bus tickets. The price depends on
+- the passenger type (baby, child, adult, senior citizen, student, military)
+
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+- the travelling type (as single or in a group)
+- the distance (zone 1. 2. 3)
+- the kind of transport (o
+
+
+Q0361:
+Failed to extract complete question structure
+Question #:361
+Given some statements about independence of testing
+i. Independence is a replacement for familiarity with the code
+ii. Independence helps remove the biases produced because of own work
+iii. Similar kind of failures can be detected by anyone
+iv Assumptions by different people are diffe
+
+
+Q0365:
+Failed to extract complete question structure
+Question #:365
+Why should you choose a test technique?
+Because you need to match the way you test to the content of the product under test
+
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+Because of the time constraints that usually accompany a test project
+Because this way you cover the full scope of the produc
+
+
+Q0366:
+Failed to extract complete question structure
+Question #:366
+Which of the following BEST matches the descriptions with the different categories of test techniques?
+1.Test cases are based on the test basis which may include the requirements, use cases and user stories
+2.Test cases are based on the test basis which may include the software archit
+
+
+Q0369:
+Failed to extract complete question structure
+Question #:369
+
+A.  
+B.  
+C.  
+D.  
+A.  
+During iteration planning, a scrum team uses an estimation technique called planning poker to estimate the 
+effort required to deliver a critical user story. In advance of the estimation session, the team agreed on some 
+ground rules to limit the number of po
+
+
+Q0377:
+Failed to extract complete question structure
+Question #:377
+Which of the following BEST describes exploratory testing?
+Exploratory testing is a suitable test technique which may replace both black-box and white-box test 
+techniques
+Exploratory testing is a valid and useful black-box test technique since it focuses on test cases related to 
+the
+
+
+Q0380:
+Failed to extract complete question structure
+Question #:380
+In Agile teams, testers closely collaborate with all other team members. This close collaboration could be 
+problematic and result in testing-related organizational risks.
+Which TWO of the following organization risks could be encountered?
+I.Testers lose motivation and fail at their c
+
+
+Q0390:
+Failed to extract complete question structure
+Question #:390
+For withdrawing money tram an Automated Teller Machine (ATM), the following conditions are required:
+- The bank card is valid
+- The PIN code is correct
+- Money is available in the user's account
+
+A.  
+B.  
+C.  
+D.  
+The following are some possible interactions between the user and the
+
+
+Q0394:
+Failed to extract complete question structure
+Question #:394
+Which of the following CORRECTLY matches the roles and responsibilities in a formal review?
+Facilitator - Fixes defects in the work product under review
+Scribe - Collates potential defects found during the individual review activity
+
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+R
+
+
+
+Chinese PDF Errors: 3
+
+Q0118:
+Failed to extract complete question structure
+问题编号：118
+以下哪一项正确地代表了测试先行的方法？
+A. 先重构代码，然后编写并运行测试。
+B. 应用程序的行为以“给定/当/那么”的格式编写，然后编写并运行测试。
+C. 测试源自验收标准，运行测试以检查代码是否通过这些测试。
+首先测试会失败，然后编写代码以通过测试，如此反复迭代。
+
+Answer: D
+
+
+Q0217:
+Failed to extract complete question structure
+问题编号：217
+下图展示了已完成项目测试的相关指标。请指出 A、B 虚线以及 X、Y 轴分别代表什么。
+
+
+答案：D
+解释
+选项 D 正确地解释了测试指标图中 A、B 两条线以及 X、Y 轴所代表的含义。
+根据选项 D：
+X 轴代表时间
+Y 轴表示数量
+A 线代表未解决的错误数量
+B 行代表已执行测试的总数
+此信息对于理解及分析已完成项目的测试指标至关重要。
+ISTQB 基础级认证测试人员（CTFL）v4.0 教程，第 2.5.1 节，第 35 页。
+
+
+Q0261:
+Failed to extract complete question structure
+问题编号：261
+将每个目标与正确的测试级别相匹配 
+目标： 
+A) 验证系统的功能性和非功能性行为是否符合设计和规范。B) 验证接口的功能性和非功能性行为是否符合设计。C) 验证组件的功
+能性和非功能性行为是否符合设计和规范。D) 建立对整个系统质量的信心。 
+测试级别： 
+1.组件测试。 
+2.集成测试。 
+3.系统测试。 
+4.验收测试。
+
+A. A3，B2，C4，D1
+B. A2、B3、C1、D4
+C. A3. B2. C1. D4
+答案：C
+解释
+测试级别及其目标可对应如下：
+验证系统的功能和非功能行为是否符合设计和规范要求（A3：系统测试）。
+验证接口的功能和非功能行为是否符合设计
+
