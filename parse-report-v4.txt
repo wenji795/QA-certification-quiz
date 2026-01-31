@@ -1,0 +1,847 @@
+ISTQB PDF Parse Report V4
+==================================================
+Generated: 2026-01-31T02:09:59.218Z
+
+English PDF Errors: 43
+
+Q0008:
+Failed to extract complete question structure
+Question #:8
+A software company decides to invest in reviews of various types. The thought process they have is that each 
+artifact needs to be reviewed using only one of the review methods depending on the criticality of the artifact.
+The thought process is incorrect. The whole company should adopt
+
+
+Q0030:
+Failed to extract complete question structure
+Question #:30
+The following diagram displays the logical dependencies between requirements and the individual 
+requirement priorities. For example, "R2->R3" means that R3 is dependent on R2. Priority is indicated by the 
+number next to the letter ”P" i.e. P1 has a higher priority than P2.
+
+A.  
+B.  
+
+
+Q0042:
+Failed to extract complete question structure
+Question #:42
+Confirmation testing is performed after:
+a defect is fixed and after other tests do not find any side-effect introduced in the software as a result of 
+such fix
+a failed test, and aims to run that test again to confirm that the same behavior still occurs and thus 
+appears to be reprodu
+
+
+Q0044:
+Failed to extract complete question structure
+Question #:44
+The fact that defects are usually not evenly distributed among the various modules that make up a software 
+application, but rather their distribution tend to reflect the Pareto principle:
+is a false myth
+is expressed by the testing principle referred to as Tests wear out'
+is expressed
+
+
+Q0059:
+Failed to extract complete question structure
+Question #:59
+Which of the following statements about Experience Based Techniques (EBT) is correct?
+EBT use tests derived from the test engineers' previous experience with similar technologies.
+EBT is based on the ability of the test engineer to implement various testing techniques.
+
+C.  
+D.  
+A.  
+
+
+
+Q0062:
+Failed to extract complete question structure
+Question #:62
+Software was found lo take much more time than the stated requirement of less than one second to save a file. 
+Upon investigation it was found that there was an unnecessary check inside a loop which was slowing down 
+the file-save operation. The software not being able to meet the desi
+
+
+Q0067:
+Failed to extract complete question structure
+Question #:67
+Your manager asked you when testing will be complete. In order to answer this question, you'll most likely 
+use:
+Test progress reports
+Your colleagues advice
+A conversion spreadsheet
+A Test Oracle
+Answer: A
+Explanation
+When a manager asks when testing will be complete, the most appropr
+
+
+Q0069:
+Failed to extract complete question structure
+Question #:69
+Pariksha labs is a mature software testing company. They are TMMi level 5 certified. Their testing processes 
+are well defined. Which ONE of the following statements is likely to be CORRECT about them?
+The company uses same test strategy for all the projects doing minor changes based o
+
+
+Q0103:
+Failed to extract complete question structure
+Question #:103
+The following requirement is given “Set X to be the sum of Y and Z”.
+All the following four implementations have bugs.
+Which one of the following bugs can be caught by Static Analysis?
+int x = 1.
+int y = 2.
+int y = 3.
+X = y=z;
+int x = 1.
+int y = 2.
+int z = 3.
+X = z-y
+int x = 1.
+Int y 
+
+
+Q0111:
+Failed to extract complete question structure
+Question #:111
+A document descnbes the test procedures that have been derived for the identified test sets Among other 
+things, the order in which the test cases in the corresponding test set are to be executed according to the 
+dependencies described by preconditions and postconditions is specified
+
+
+Q0116:
+Failed to extract complete question structure
+Question #:116
+During component testing of a program if 100% decision coverage is achieved, which of the following 
+coverage criteria is also guaranteed to be 100%?
+
+A.  
+B.  
+C.  
+D.  
+100% Stale transition coverage
+100% Equivalence class coverage
+100% Boundary value coverage
+100% Statement coverag
+
+
+Q0119:
+Failed to extract complete question structure
+Question #:119
+Which ONE of the following elements is TYPICALLY used to guide testing during ?exploratory testing
+A test charter that defines the testing objectives for the test session.
+A comprehensive specification that must be fully available before testing begins.
+A detailed test script that pre
+
+
+Q0150:
+Failed to extract complete question structure
+Question #:150
+Which of the following statements is NOT true about Configuration management and software testing?
+Configuration management helps maintain consistent versions of software artifacts.
+Configuration management supports the build process, which is essential for delivering a test release 
+
+
+
+Q0168:
+Failed to extract complete question structure
+Question #:168
+Determining the schedule for each testing activity and test milestones for a test project, using activity 
+estimates, available resources, and other constraints is a typical task performed during
+Test execution
+Test design.
+Test analysis.
+
+D.  
+A.  
+B.  
+C.  
+D.  
+Test planning
+Answer
+
+
+Q0171:
+Failed to extract complete question structure
+Question #:171
+Which of the following statements about impact of DevOps on testing is CORRECT?
+DevOps helps eliminate manual testing by having focus on continuous automated testing
+DevOps helps shift focus of testing people to perform operations testing
+DevOps helps bring focus on testing of non-fun
+
+
+Q0194:
+Failed to extract complete question structure
+Question #:194
+Which of the following is the main difference between quality assurance (QA) and quality control <QC)?
+A is the responsibility of everyone on a project, while QC is the responsibility of a dedicated team.
+A is a process-oriented approach, while QC is a product-oriented approach.
+A is 
+
+
+Q0215:
+Failed to extract complete question structure
+Question #:215
+From a testing perspective, configuration management
+Allows the expected results to be compared with the actual results.
+Allows the tracking of all changes to versions of the testware.
+
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+Includes all activities that direct and control an organisation with 
+
+
+Q0216:
+Failed to extract complete question structure
+Question #:216
+Which of the following options is correct with respect to the differentiation of black-box techniques, white-
+box techniques, and experience-based testing?
+Black-box test techniques are based on requirements, white-box tests on source code. Therefore, black-
+box test techniques are al
+
+
+Q0228:
+Failed to extract complete question structure
+Question #:228
+The acceptance criteria associated with a user story:
+are often written in a rule-oriented format using the template referred to as "Given/When/Then"
+are often documented following in rule-oriented format using the following template: "As a [role], I 
+want [feature], so that I can [be
+
+
+Q0232:
+Failed to extract complete question structure
+Question #:232
+Which ONE of the following activities TYPICALLY belongs to the planning phase of the review process?
+A separate defect report is created for each identified defect so that corrective actions can be tracked.
+Each reviewer conducts an individual review to identify anomalies, recommendat
+
+
+Q0246:
+Failed to extract complete question structure
+Question #:246
+Which of the following statements is CORRECT about White-box testing?
+White-box testing helps find defects even when specifications are vague because it takes into account 
+the code
+box testing helps find defects because it provides for requirements based coverage
+White-box testing he
+
+
+Q0248:
+Failed to extract complete question structure
+Question #:248
+A number of characteristics are given for impact of SDLC on the testing effort.
+i. Finishing of requirements review leading to test analysis
+ii. Both - static and dynamic testing performed at unit testing level
+
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+iii. Frequent regression testing 
+
+
+Q0260:
+Failed to extract complete question structure
+Question #:260
+A possible risk of introducing test automation is:
+the tool may not be fit-for-purpose.
+the tool may create additional development dependencies.
+the tool may not be compatible with the development platform.
+the tool will be owned and maintained by developers and replace testers.
+Answe
+
+
+Q0270:
+Failed to extract complete question structure
+Question #:270
+Which ONE of the following options MOST ACCURATELY describes ?branch testing
+In branch testing, the coverage items are executable statements. The aim is to design test cases that 
+exercise statements in the code until an acceptable level of coverage is achieved, expressed as a 
+percen
+
+
+Q0271:
+Failed to extract complete question structure
+Question #:271
+Which of the following can be considered a VALID exit criterion?
+I Estimates of defect density or reliability measures.
+II. The completion and publication of an exhaustive Test Report.
+III. Accuracy measures, such as code, functionality or risk coverage.
+IV Residual risks such as lack
+
+
+Q0292:
+Failed to extract complete question structure
+Question #:292
+Test automation allows you to:
+demonstrate the absence of defects
+produce tests that are less subject to human errors
+avoid performing exploratory testing
+increase test process efficiency by facilitating management of defects
+Answer: B
+Explanation
+Test automation allows you to produce
+
+
+Q0295:
+Failed to extract complete question structure
+Question #:295
+Calculate the measurement error SD for the following estimates done using three point estimation technique-
+Most optimistic effort (a) -120 person days Most likely effort (m) -180 person days Most pessimistic effort (b) 
+- 240 person days
+
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+A.  
+
+
+
+Q0305:
+Failed to extract complete question structure
+Question #:305
+"Statement Testing" is part of;
+
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+Specification Based testing
+Decision Testing
+Experience based testing
+Structured based testing
+Answer: D
+Explanation
+Statement Testing is a type of white-box testing technique where the test cases are designed ba
+
+
+Q0306:
+Failed to extract complete question structure
+Question #:306
+You are working in an agile team on the creation of software for use in robotic assistance systems that support 
+industrial manufacturing processes. You are currently in the effort estimation phase using planning poker. In 
+the current sprint, three user stories are to be implemented:
+
+
+Q0308:
+Failed to extract complete question structure
+Question #:308
+Select the roles required in a formal review:
+Author, Management, Facilitator, Review Leader, Reviewers, Scribe
+Author, Tester. Facilitator. Review Leader. Reviewers. Scribe
+Author, Business analyst. Facilitator, Review Leader. Reviewers. Scribe
+Author. Developer, Facilitator. Review 
+
+
+Q0309:
+Failed to extract complete question structure
+Question #:309
+A system has a self-diagnostics module that starts executing after the system is reset. The diagnostics are 
+running 12 different tests on the systems memory hardware. The following is one of the requirements set for 
+the diagnostics module:
+'The time taking the diagnostics tests to e
+
+
+Q0313:
+Failed to extract complete question structure
+Question #:313
+A typical objective of testing is to
+Determine the most appropriate level of detail with which to design test cases.
+Verify the compliance of the test object with regulatory requirements.
+Plan test activities in accordance with the existing test policy and test strategy
+Verify the cor
+
+
+Q0315:
+Failed to extract complete question structure
+Question #:315
+The tests at the bottom layer of the test pyramid:
+run faster than the tests at the top layer of the pyramid
+
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+cover larger pieces of functionalities than the tests at the top layer of the pyramid
+are defined as 'Ul Tests' or 'End-
+
+
+Q0334:
+Failed to extract complete question structure
+Question #:334
+For the same financial institution in Question 12, with the same requirements and expectations, what would be 
+the most likely investment values used in testing if two-point boundary value analysis is used to design test 
+cases specific to the 13% interest rate equivalence partition?
+
+
+
+Q0345:
+Failed to extract complete question structure
+Question #:345
+Which of the following statements best describes the difference between product risk and project risk in 
+software testing?
+Product risk refers to the risk associated with the project's schedule, budget, and resources, while 
+project risk refers to the risk associated with the quality
+
+
+Q0347:
+Failed to extract complete question structure
+Question #:347
+Manager responsibilities in formal review includes ad except one of the following: 
+Planning the review
+Determines if the review objectives have been met
+Decide on the execution of reviews
+Allocate time for review
+Answer: B
+Explanation
+A formal review is a type of review that follows 
+
+
+Q0350:
+Failed to extract complete question structure
+Question #:350
+A typical objective of testing is to ensure that:
+testing is used to drive the development of a software
+a software has been tested using a combination of test techniques
+there are no defects in a software that is about to be released
+a software has been properly covered
+Answer: B
+Exp
+
+
+Q0355:
+Failed to extract complete question structure
+Question #:355
+In which of the following test documents would you expect to find test exit criteria described9
+Test design specification
+Project plan
+Requirements specification
+Test plan
+Answer: D
+
+A.  
+B.  
+C.  
+D.  
+Explanation
+Test exit criteria are the conditions that must be fulfilled before co
+
+
+Q0370:
+Failed to extract complete question structure
+Question #:370
+The whole-team approach:
+
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+promotes the idea that all team members should have a thorough understanding of test techniques
+is a consensus-based approach that engages the whole team in estimating the user stories
+promotes the idea that all team members
+
+
+Q0379:
+Failed to extract complete question structure
+Question #:379
+Atypical generic skill required for the role of tester is the ability to
+Take on the role of developer to meet challenging project deadlines
+Assume leadership aimed at imposing decisions on the rest of the team.
+Use tools to make the execution of repetitive testing tasks more efficien
+
+
+Q0388:
+Failed to extract complete question structure
+Question #:388
+A calculator software is used to calculate the result for 5+6.
+The user noticed that the result given is 6.
+This is an example of;
+Mistake
+Fault
+Error
+Failure
+Answer: D
+Explanation
+According to the ISTQB Glossary of Testing Terms, Version 4.0, 2018, page 18, a failure is “an event in 
+
+
+Q0389:
+Failed to extract complete question structure
+Question #:389
+A Static analysis tool analyzes a given program's CONTROL FLOW among other things. Which of the 
+following options represents the most likely outcome of the control flow analysis:
+Identification of unreachable code
+Report on adherence to the coding standards
+Number of comment lines
+Nu
+
+
+Q0392:
+Failed to extract complete question structure
+Question #:392
+A virtual service emulating a real third-party service and the automated test scripts (aimed at testing the 
+system under test) that interact with that service, are test work products that are typically created during:
+
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+C.  
+D.  
+A.  
+B.  
+Test monitoring
+
+
+
+Chinese PDF Errors: 19
+
+Q0021:
+Failed to extract complete question structure
+问题编号：21
+考虑以下关于软件测试的陈述（I 至 V）：
+I. 可应用于非可执行的工作产品。
+
+2。可用于衡量性能效率。
+3。能够导致缺陷的检测。
+四、能够直接发现缺陷。
+五、能够识别由潜在缺陷导致的意外行为。
+以下选项中，哪一项最能准确描述静态测试的特点？
+A. 陈述 I、III 和 IV
+B. 陈述 II、IV 和 V
+C. 陈述 I、II 和 IV
+D. 陈述 II、III 和 V
+答案：A
+解释
+全面且详尽的深入解释：
+静态测试（A）适用于不可执行的工作产品（I），例如需求或代码审查。它还能发现缺陷（III），直接找出缺陷（IV），
+而无需执行软件。选项 B、C 和 D 错误地将静态
+
+
+Q0037:
+Failed to extract complete question structure
+问题编号：37
+关于确认测试和回归测试，以下哪个陈述是正确的？
+确认测试用于确认正在运行的测试的质量，而回归测试则确保在进行更改后软件仍能正常运行。
+B. 确认测试是一项可选活动，而回归测试则是不可妥协的。
+C. 确认测试旨在验证缺陷是否已解决，而回归测试则确保在进行更改后现有功能仍能正常运行。
+D. 在执行重新测试和回归测试期间，测试人员的参与至关重要。
+E. 在重新测试和回归测试期间，测试人员的参与至关重要。
+答案：C
+解释
+确认测试，也称为重新测试，旨在验证特定缺陷是否已得到修复。而回归测试则是为了确保近期所
+做的更改没有对软件的现有功能产生不利影响。这两种测试对于在软件修改后保持其完整
+
+
+Q0004:
+Failed to extract complete question structure
+问题编号：4
+缺陷通常并非均匀地分布在构成软件应用程序的各个模块中，而是其分布往往遵循帕累托原则：
+A 是一个错误的传说
+B. 由被称为“测试会损耗”的测试原理来表达
+C. 由被称为“缺陷聚集”的测试原则来体现
+D. 通过被称为“缺陷预测”的测试原则来体现
+答案：C
+解释
+缺陷通常并非均匀分布于构成软件应用程序的各个模块中，而是其分布往往遵循帕累托原则，这一事实由被称为“缺陷聚集”的测
+试原则来表达。该原则指出，少数模块包含了检测到的大部分缺陷，或者少数原因导致了大部分缺陷。这一原则可用于指导测试分
+析和设计活动，通过优先测试最关键或风险最大的模块，或者对它们应用更严格的测试技术。因此，选项 
+
+
+Q0062:
+Failed to extract complete question structure
+问题编号：62
+发现软件保存文件所需的时间远远超过了规定的不到一秒的要求。经调查，发现在一个循环中存在不必要的检查，这拖慢了文
+件保存操作的速度。软件无法达到期望的响应时间，这是（性能）未达标的一个例子。
+这不是缺陷
+B. 缺陷
+C. 错误
+D. 失败
+答案：D
+解释
+故障是指组件或系统未能在规定限度内执行所需功能的事件。故障可被软件用户或其他利益相关者观察到。故障是由软件中
+的一个或多个缺陷引起的。在这种情况下，软件无法满足期望的响应时间就是一个故障的例子，因为它偏离了规定的要求并
+影响了用户体验。它不是缺陷，缺陷是指导致故障的软件中的缺陷。它也不是错误，错误是指导致不正确结果的人为行为。
+
+
+
+Q0095:
+Failed to extract complete question structure
+问题编号：95
+在敏捷（迭代增量）开发模型的背景下，以下关于测试的陈述哪一项是正确的？
+A. 单元测试和验收测试是确保系统按预期运行的最重要的测试。
+B. 每一轮测试都必须完全结束，新的开发迭代才能开始。
+C. 每当向现有系统添加新的增量时，都需要进行回归测试。D. 只执行某些类型的非功能性测
+试和探索性测试。
+答案：C
+解释
+在敏捷（迭代增量）开发模型的背景下，测试被整合到开发流程中，并在整个项目生命周期内持续
+进行。敏捷测试强调适应性以及在开发的不同阶段获取反馈的需求。
+选项 C 是正确的，因为每当向现有系统添加新的增量时，回归测试确实是必要的。敏捷开发通常涉
+及对代码库的频繁更改和添加，
+
+
+Q0107:
+Failed to extract complete question structure
+问题编号：107
+
+一家软件开发公司大力投资工具以支持整个软件开发生命周期，包括测试。他们拥有一款工具，
+能够实现构建的自动化创建和安装，以及后续各类自动化测试的执行。关于这种测试工具，以下
+哪一项陈述是正确的？
+这是一个协作工具的示例。
+B. 这是一个测试实施工具的示例
+C. 这是与 DevOps 相关的工具的一个示例。
+D. 这是一个自动化单元测试工具的示例
+答案：B
+
+
+Q0116:
+Failed to extract complete question structure
+问题编号：116
+在对程序进行组件测试时，如果实现了 100% 的判定覆盖，那么以下哪个覆盖标准也必然达到 100%？
+
+A. 100% 过时转换覆盖率
+B. 100% 等价类覆盖
+C. 100% 边界值覆盖
+D. 100% 语句覆盖率
+答案：D
+解释
+语句覆盖率是一种结构覆盖率度量标准，用于衡量测试套件执行源代码中可执行语句的百分比。决策覆盖率是另一种结构覆盖
+率度量标准，用于衡量测试套件执行源代码中决策结果（如分支或条件）的百分比。决策覆盖率是一种比语句覆盖率更强的度
+量标准，因为它要求对每个决策的所有可能结果进行测试，而语句覆盖率仅要求每个语句至少执行一次。因此，如果一个测试
+套件实现了
+
+
+Q0118:
+Failed to extract complete question structure
+问题编号：118
+以下哪一项正确地代表了测试先行的方法？
+A. 先重构代码，然后编写并运行测试。
+B. 应用程序的行为以“给定/当/那么”的格式编写，然后编写并运行测试。
+C. 测试源自验收标准，运行测试以检查代码是否通过这些测试。
+首先测试会失败，然后编写代码以通过测试，如此反复迭代。
+
+Answer: D
+
+
+Q0148:
+Failed to extract complete question structure
+问题编号：148
+贵组织的测试策略指出，使用多种方法来估算测试工作量是可取的。您负责估算下一个项目的测试
+工作量。根据历史数据，开发与测试工作量之比为 5:3。
+初步估计开发工作需要 450 个人工日。
+以下选项中，哪一个与基于比率的方法估算的测试工作量相对应？
+750 人日
+B. 180 人日
+C. 720 人日
+D. 270 人日
+
+答案：D
+解释
+全面且详尽的深入解释：
+基于比率的估算方法依赖于开发和测试工作量之间的历史关系。
+按照给定的 5:3 比例：
+因此，正确答案是 270 人日（D）。
+（A）和（C）是错误的，因为它们高估了所需的努力。
+（B）根据该比率低估了测试工作量。
+基于比
+
+
+Q0171:
+Failed to extract complete question structure
+问题编号：171
+以下关于 DevOps 对测试影响的陈述，哪一项是正确的？
+A. DevOps 通过专注于持续的自动化测试来帮助消除手动测试。
+B. DevOps 有助于将测试人员的重心转移到执行操作测试上
+C. DevOps 有助于将重点放在非功能性特征的测试上
+D. DevOps 有助于将运维人员的关注点转移到功能测试上
+答案：A
+
+
+Q0183:
+Failed to extract complete question structure
+问题编号：183
+字母数字密码必须由 4 到 7 个字符组成，并且必须包含至少一个数字、一个大写字母和一个小写字母。
+以下哪一组测试用例代表了应用于密码长度的二值边界值分析的正确结果？（注意：测试用例之间用分号分隔）
+A. 1xA；aB11；Pq1ZZab；7iDD0a1x
+巴阿布十一；九九尔思普：五四恩恩一零；七爱迪迪奥阿一克赛
+C. 1xB：aB11：99rSp：5NnN10；4NnN10T；44ghWn19
+D. 一铑特；斯普五三；三恩三伊零；八斯比迪比
+答案：D
+解释
+对密码长度进行二值边界值分析的正确结果是选项 D 所代表的测试用例集。边界值分析是一种测试设计技术，重点关注等价类边界
+
+
+Q0195:
+Failed to extract complete question structure
+问题编号：195
+一种针对学生的考试成绩指标会根据连续学习的时长（少于 4 小时、4 至 8 小时、9 至 12 小时或超过 12 小时）以及学习期
+间对学习材料的平均专注程度（低、中或高）来生成一个表现分数。
+给定以下测试用例：
+小时强度得分
+
+T1 3 低 5
+T2 14 高 95
+T3 9 低 75
+为了确保对所有有效的输入等价类实现完全覆盖，至少还需要多少个额外的测试用例？
+A. 1
+B. 2
+C. 3
+D. 4
+答案：C
+解释
+考虑到学习时长和强度的有效输入等价类的多样性，还需要另外三个测试用例才能全面覆盖所有有效等价类。这通常包括测
+试那些初始测试用例未涵盖的不同时长和强度水平的组
+
+
+Q0217:
+Failed to extract complete question structure
+问题编号：217
+下图展示了已完成项目测试的相关指标。请指出 A、B 虚线以及 X、Y 轴分别代表什么。
+
+
+答案：D
+解释
+选项 D 正确地解释了测试指标图中 A、B 两条线以及 X、Y 轴所代表的含义。
+根据选项 D：
+X 轴代表时间
+Y 轴表示数量
+A 线代表未解决的错误数量
+B 行代表已执行测试的总数
+此信息对于理解及分析已完成项目的测试指标至关重要。
+ISTQB 基础级认证测试人员（CTFL）v4.0 教程，第 2.5.1 节，第 35 页。
+
+
+Q0253:
+Failed to extract complete question structure
+问题编号：253
+一家银行的软件具有锁定透支额超过 10,000 美元账户的功能。
+由于代码中的一个错误，一旦账户透支达到 1000 美元，系统就会锁定这些账户。
+基于此背景，以下哪项陈述是正确的？
+这是一个缺陷的例子，即它未被发现，会损害终端客户和公司（银行）的利益。
+这是一个缺陷的例子，如果未被发现，将会给最终客户造成损害，但不会给公司（银行）带来损
+失。
+
+C. 这是一个缺陷的例子，如果未被发现，不会对最终客户造成损害，但会对公司（银行）造成损害。
+D. 这是一个缺陷的例子，如果未被发现，既不会对终端客户也不会对公司（银行）造成任何实际损害。
+答案：A
+解释
+缺陷是指组件或系统中存在的缺
+
+
+Q0261:
+Failed to extract complete question structure
+问题编号：261
+将每个目标与正确的测试级别相匹配 
+目标： 
+A) 验证系统的功能性和非功能性行为是否符合设计和规范。B) 验证接口的功能性和非功能性行为是否符合设计。C) 验证组件的功
+能性和非功能性行为是否符合设计和规范。D) 建立对整个系统质量的信心。 
+测试级别： 
+1.组件测试。 
+2.集成测试。 
+3.系统测试。 
+4.验收测试。
+
+A. A3，B2，C4，D1
+B. A2、B3、C1、D4
+C. A3. B2. C1. D4
+答案：C
+解释
+测试级别及其目标可对应如下：
+验证系统的功能和非功能行为是否符合设计和规范要求（A3：系统测试）。
+验证接口的功能和非功能行为是否符合设计
+
+
+Q0292:
+Failed to extract complete question structure
+问题编号：292
+测试自动化使您能够：
+证明不存在缺陷
+B. 制定出更少受人为错误影响的测试
+C. 避免进行探索性测试
+D. 通过促进缺陷管理来提高测试流程效率
+答案：B
+解释
+测试自动化使您能够生成更少受人为错误影响的测试，因为它们可以执行预定义的测试脚本或测试用例，并且输入、输出和预期
+结果都保持一致。测试自动化还可以减少执行重复性或繁琐测试（如回归测试、性能测试或数据驱动测试）所需的人工努力和时
+间。测试自动化并不能表明不存在缺陷，因为它只能验证被测系统在预期情况下的行为，而无法验证意外或未知的情况。测试自
+动化并不能替代探索性测试，因为探索性测试是一种有价值的技巧，用于发现自动化测试未
+
+
+Q0314:
+Failed to extract complete question structure
+问题编号：314
+状态转换图描述了控制系统在不同操作模式下的行为。初始状态为“正常模式”。
+以下哪个测试用例涵盖了无效的序列？
+A. 正常模式 # 诊断模式 # 降级模式 # 紧急模式 # 诊断模式 # 正常模式 # 诊断模式
+B. 正常模式 # 降级模式 # 正常模式 # 诊断模式 # 降级模式 # 紧急模式 # 诊断模式
+C. 正常模式 # 诊断模式 # 降级模式 # 紧急模式 # 诊断模式 # 正常模式 # 降级模式
+D. 正常模式 # 诊断模式 # 正常模式 # 诊断模式 # 紧急模式 # 诊断模式 # 正常模式
+答案：D
+解释
+全面且详尽的深入解释：
+状态转换测试根据既定规则验证有效
+
+
+Q0315:
+Failed to extract complete question structure
+问题编号：315
+测试金字塔底层的测试：
+比金字塔顶层的测试运行得更快
+
+B. 涵盖比金字塔顶层测试更大的功能模块
+C. 在金字塔模型的不同层级中被定义为“单元测试”或“端到端测试”
+D. 是基于经验的测试技术生成的无脚本测试
+答案：A
+
+
+Q0334:
+Failed to extract complete question structure
+问题编号：334
+对于问题 12 中的同一金融机构，在相同的要求和期望下，如果使用两点边界值分析来设计针对 13% 利率等价划分的测试
+用例，那么在测试中所采用的最有可能的投资值会是什么？
+10 万兰特、10 万零 1 兰特、50 万兰特、50 万零 1 兰特。
+B. 99999 兰特，100000 兰特，499999 兰特，500000 兰特。
+十万兰特。五十万兰特。
+D. 99 000 元，500 001 元。
+答案：A
+解释
+对于边界值分析，测试用例应包含 13% 利率范围的等价类内部和外部的边界值：
+10 万兰特（刚好在之前的范围内）
+
+100,001 英镑（13%税率的起征点）
+50
+

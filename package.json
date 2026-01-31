@@ -10,6 +10,7 @@
     "parse:istqb": "tsx scripts/parse-istqb-pdf.ts",
     "parse:istqb:v2": "tsx scripts/parse-istqb-pdf-v2.ts",
     "parse:istqb:v3": "tsx scripts/parse-istqb-pdf-v3.ts",
+    "parse:istqb:v4": "tsx scripts/parse-istqb-pdf-v4.ts",
     "debug:pdf": "tsx scripts/debug-pdf.ts"
   },
   "dependencies": {

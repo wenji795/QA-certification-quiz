@@ -41,14 +41,20 @@ export async function loadSyllabus(examId: string): Promise<SyllabusNode> {
  */
 export async function loadQuestions(examId: string, language: 'en' | 'zh'): Promise<Question[]> {
   try {
-    const response = await fetch(`/content/exams/${examId}/questions.${language}.json`);
+    const url = `/content/exams/${examId}/questions.${language}.json`;
+    console.log(`[Loader] Loading questions from: ${url}`);
+    const response = await fetch(url);
     if (!response.ok) {
       throw new Error(`Failed to load questions: ${response.statusText}`);
     }
     const questions = await response.json();
+    console.log(`[Loader] Loaded ${questions.length} raw questions from ${language} file`);
     // Adapt legacy format if needed
-    return adaptQuestions(questions, examId);
+    const adapted = adaptQuestions(questions, examId);
+    console.log(`[Loader] After adaptation: ${adapted.length} questions`);
+    return adapted;
   } catch (error) {
+    console.error(`[Loader] Error loading questions for ${examId} (${language}):`, error);
     throw new Error(`Error loading questions for ${examId} (${language}): ${error}`);
   }
 }

@@ -192,7 +192,21 @@ export function createSessionStore(examId: string) {
     if (typeof window === 'undefined') {
       return null;
     }
-    return deserializeSessionState(safeGetJSON(storageKeys.lastSession));
+    const saved = safeGetJSON(storageKeys.lastSession);
+    if (!saved) {
+      return null;
+    }
+    
+    const state = deserializeSessionState(saved);
+    
+    // Validate: if session has too few questions (likely old cached data), ignore it
+    if (state && state.questions && state.questions.length < 10) {
+      console.warn(`[SessionStore] Ignoring old session with only ${state.questions.length} questions. Expected 389.`);
+      safeRemoveItem(storageKeys.lastSession);
+      return null;
+    }
+    
+    return state;
   };
   
   const initialState = loadInitialState();
@@ -202,7 +216,9 @@ export function createSessionStore(examId: string) {
     currentQuestion: initialState ? getCurrentQuestion(initialState) : null,
     
     startPractice: async (examIdParam, filters) => {
+      console.log(`[SessionStore] Starting practice for ${examIdParam} with filters:`, filters);
       const state = await createPracticeSession(examIdParam, filters);
+      console.log(`[SessionStore] Practice session created with ${state.questions.length} questions`);
       set({ sessionState: state, currentQuestion: getCurrentQuestion(state) });
       
       // Save to localStorage
@@ -210,7 +226,9 @@ export function createSessionStore(examId: string) {
     },
     
     startExam: async (examIdParam, seed) => {
+      console.log(`[SessionStore] Starting exam for ${examIdParam}`);
       const state = await createExamSession(examIdParam, seed);
+      console.log(`[SessionStore] Exam session created with ${state.questions.length} questions`);
       set({ sessionState: state, currentQuestion: getCurrentQuestion(state) });
       
       // Save to localStorage

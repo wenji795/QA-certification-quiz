@@ -62,20 +62,76 @@ export async function createPracticeSession(
   const questionsEn = await loadQuestions(examId, 'en');
   const questionsZh = await loadQuestions(examId, 'zh');
   
-  // Merge questions (assuming same questionIds in both files)
+  // Debug: Log loaded question counts
+  console.log(`[SessionEngine] Loaded ${questionsEn.length} EN questions, ${questionsZh.length} ZH questions`);
+  
+  // Merge questions: combine EN and ZH content by questionId
   const questionMap = new Map<string, Question>();
-  questionsEn.forEach(q => questionMap.set(q.questionId, q));
+  
+  // First, add all English questions
+  questionsEn.forEach(q => questionMap.set(q.questionId, { ...q }));
+  
+  // Then, merge Chinese content into existing questions
+  questionsZh.forEach(qZh => {
+    const qEn = questionMap.get(qZh.questionId);
+    if (qEn) {
+      // Check for parsing errors
+      const hasEmptyEnStem = !qEn.stem.en || qEn.stem.en.trim() === '';
+      const hasEmptyEnOptions = qEn.options.some(opt => !opt.text.en || opt.text.en.trim() === '');
+      const hasZhContent = qZh.stem.zh && qZh.stem.zh.trim() !== '';
+      
+      if (hasEmptyEnStem || hasEmptyEnOptions) {
+        console.warn(`[SessionEngine] Question ${qEn.questionId} has parsing issues:`, {
+          emptyStem: hasEmptyEnStem,
+          emptyOptions: hasEmptyEnOptions,
+          hasZhContent,
+        });
+      }
+      
+      // Merge bilingual content
+      questionMap.set(qZh.questionId, {
+        ...qEn,
+        stem: {
+          en: qEn.stem.en || qZh.stem.en || '',
+          zh: qZh.stem.zh || qEn.stem.zh || '',
+        },
+        options: qEn.options.map((optEn, idx) => {
+          const optZh = qZh.options[idx];
+          return {
+            ...optEn,
+            text: {
+              en: optEn.text.en || (optZh?.text.en || ''),
+              zh: optZh?.text.zh || optEn.text.zh || '',
+            },
+          };
+        }),
+        explanation: {
+          en: qEn.explanation.en || qZh.explanation.en || '',
+          zh: qZh.explanation.zh || qEn.explanation.zh || '',
+        },
+      });
+    } else {
+      // If EN question doesn't exist, add ZH question
+      questionMap.set(qZh.questionId, { ...qZh });
+    }
+  });
   
   let questions: Question[] = Array.from(questionMap.values());
+  
+  console.log(`[SessionEngine] After merge: ${questions.length} questions`);
   
   // Filter by syllabus node if specified
   if (filters.syllabusNodeId) {
     const syllabus = await loadSyllabus(examId);
+    const beforeFilter = questions.length;
     questions = filterQuestionsBySyllabusNode(questions, filters.syllabusNodeId, syllabus);
+    console.log(`[SessionEngine] After syllabus filter (${filters.syllabusNodeId}): ${beforeFilter} -> ${questions.length} questions`);
   }
   
   // Shuffle questions for practice
   questions = shuffleArray(questions);
+  
+  console.log(`[SessionEngine] Final practice session: ${questions.length} questions`);
   
   const languageMode = convertLanguageFilterToMode(filters.languageMode);
   
@@ -101,14 +157,72 @@ export async function createExamSession(
   // Load exam config to get question count
   // For now, we'll use a default - in real implementation, load ExamConfig
   const questionsEn = await loadQuestions(examId, 'en');
+  const questionsZh = await loadQuestions(examId, 'zh');
+  
+  console.log(`[SessionEngine] Loaded ${questionsEn.length} EN questions, ${questionsZh.length} ZH questions for exam`);
+  
+  // Merge questions: combine EN and ZH content by questionId
+  const questionMap = new Map<string, Question>();
+  
+  // First, add all English questions
+  questionsEn.forEach(q => questionMap.set(q.questionId, { ...q }));
+  
+  // Then, merge Chinese content into existing questions
+  questionsZh.forEach(qZh => {
+    const qEn = questionMap.get(qZh.questionId);
+    if (qEn) {
+      // Check for parsing errors
+      const hasEmptyEnStem = !qEn.stem.en || qEn.stem.en.trim() === '';
+      const hasEmptyEnOptions = qEn.options.some(opt => !opt.text.en || opt.text.en.trim() === '');
+      const hasZhContent = qZh.stem.zh && qZh.stem.zh.trim() !== '';
+      
+      if (hasEmptyEnStem || hasEmptyEnOptions) {
+        console.warn(`[SessionEngine] Question ${qEn.questionId} has parsing issues:`, {
+          emptyStem: hasEmptyEnStem,
+          emptyOptions: hasEmptyEnOptions,
+          hasZhContent,
+        });
+      }
+      
+      // Merge bilingual content
+      questionMap.set(qZh.questionId, {
+        ...qEn,
+        stem: {
+          en: qEn.stem.en || qZh.stem.en || '',
+          zh: qZh.stem.zh || qEn.stem.zh || '',
+        },
+        options: qEn.options.map((optEn, idx) => {
+          const optZh = qZh.options[idx];
+          return {
+            ...optEn,
+            text: {
+              en: optEn.text.en || (optZh?.text.en || ''),
+              zh: optZh?.text.zh || optEn.text.zh || '',
+            },
+          };
+        }),
+        explanation: {
+          en: qEn.explanation.en || qZh.explanation.en || '',
+          zh: qZh.explanation.zh || qEn.explanation.zh || '',
+        },
+      });
+    } else {
+      // If EN question doesn't exist, add ZH question
+      questionMap.set(qZh.questionId, { ...qZh });
+    }
+  });
+  
+  const allQuestions = Array.from(questionMap.values());
   
   // Use seed for reproducible randomization
   const rng = seed !== undefined ? seededRandom(seed) : Math.random;
   
   // Shuffle and select exam questions (default to 40, should come from config)
-  const shuffled = shuffleArrayWithRNG(questionsEn, rng);
+  const shuffled = shuffleArrayWithRNG(allQuestions, rng);
   const examQuestionCount = 40; // TODO: Load from ExamConfig
   const questions = shuffled.slice(0, examQuestionCount);
+  
+  console.log(`[SessionEngine] Exam session: ${questions.length} questions selected from ${allQuestions.length} total`);
   
   // Load exam config for duration (default to 60 minutes)
   const duration = 60; // TODO: Load from ExamConfig
